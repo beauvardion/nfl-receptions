@@ -22,10 +22,15 @@ case "${1:-}" in
       rm -rf /tmp/snap && mkdir -p /tmp/snap
       if gh release download "$TAG" --dir /tmp/snap --pattern 'data.tar.zst.part-*' 2>/dev/null; then
         cat /tmp/snap/data.tar.zst.part-* | zstd -d | tar -x
-      elif gh release download "$TAG" --dir /tmp/snap --pattern 'data.zip' 2>/dev/null; then
-        unzip -q -o /tmp/snap/data.zip -d /tmp/snap/unz
-        # the zip may hold data/ itself or the inside of it
-        if [ -d /tmp/snap/unz/data ]; then cp -a /tmp/snap/unz/data/. data/; else mkdir -p data && cp -a /tmp/snap/unz/. data/; fi
+      elif gh release download "$TAG" --dir /tmp/snap --pattern 'data*.zip' 2>/dev/null; then
+        # your first upload: one or more zips (GitHub allows 2 GB per file). Each may hold data/ itself
+        # or pieces of the inside of it (e.g. raw/ in one zip, everything else in another).
+        mkdir -p data
+        for z in /tmp/snap/data*.zip; do
+          echo "unpacking $(basename "$z")"
+          rm -rf /tmp/snap/unz && unzip -q -o "$z" -d /tmp/snap/unz
+          if [ -d /tmp/snap/unz/data ]; then cp -a /tmp/snap/unz/data/. data/; else cp -a /tmp/snap/unz/. data/; fi
+        done
       else
         echo "::error::No data snapshot found. Upload data.zip to a release tagged $TAG (see README)."
         exit 1
