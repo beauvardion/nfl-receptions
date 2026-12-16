@@ -1,0 +1,10 @@
+# Fallback only. Better: commit requirements-lock.txt made on your laptop with
+#   .venv\Scripts\python.exe -m pip freeze > requirements-lock.txt
+# so GitHub installs exactly the versions your backtests used.
+nflreadpy
+polars
+pyarrow
+numpy
+scipy
+requests
+tzdata

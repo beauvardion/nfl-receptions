@@ -1,0 +1,335 @@
+pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_books,markets_returned,credits_used,credits_left_total
+2026-12-01T20:50:01Z,props,06e52a676b516186989e3b181a37c8a7,Kansas City Chiefs @ Los Angeles Rams,2026-12-04T01:15:00Z,early,3145.0,6,player_receptions,1,999
+2026-12-02T18:00:02Z,props,c94419ba8fb818fc36a5b21b526aab75,Detroit Lions @ Atlanta Falcons,2026-12-06T18:00:00Z,early,5760.0,6,player_receptions,1,998
+2026-12-02T18:00:02Z,props,0236f9aa68d65ea03bd1ca025b749c20,Jacksonville Jaguars @ Chicago Bears,2026-12-06T18:00:00Z,early,5760.0,5,player_receptions,1,997
+2026-12-02T18:00:02Z,props,b447fab53534af892f98a74eae26c1c6,Cincinnati Bengals @ Cleveland Browns,2026-12-06T18:00:00Z,early,5760.0,4,player_receptions,1,996
+2026-12-02T18:00:03Z,props,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers @ New Orleans Saints,2026-12-06T18:00:00Z,early,5759.9,5,player_receptions,1,995
+2026-12-02T18:00:03Z,props,f8a92363386bd337975650879086cca6,Los Angeles Chargers @ Tampa Bay Buccaneers,2026-12-06T18:00:00Z,early,5759.9,3,player_receptions,1,994
+2026-12-02T18:00:03Z,props,a5495c3360b3bb13da76ba23a675c9ef,San Francisco 49ers @ New York Giants,2026-12-06T18:00:00Z,early,5759.9,3,player_receptions,1,993
+2026-12-02T18:00:04Z,props,ae3429e95ee704c7fd001cade20072d0,Washington Commanders @ Tennessee Titans,2026-12-06T18:00:00Z,early,5759.9,5,player_receptions,1,992
+2026-12-02T21:05:02Z,props,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins @ Denver Broncos,2026-12-06T21:05:00Z,early,5760.0,6,player_receptions,1,991
+2026-12-02T21:05:02Z,props,f4897f48a5351881280f7598bd826408,Philadelphia Eagles @ Arizona Cardinals,2026-12-06T21:05:00Z,early,5760.0,3,player_receptions,1,990
+2026-12-02T21:25:01Z,props,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills @ New England Patriots,2026-12-06T21:25:00Z,early,5760.0,5,player_receptions,1,989
+2026-12-02T21:25:02Z,props,c186c605febd6370b292469c9151cfb3,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:00Z,early,5760.0,5,player_receptions,1,988
+2026-12-03T01:15:01Z,props,06e52a676b516186989e3b181a37c8a7,Kansas City Chiefs @ Los Angeles Rams,2026-12-04T01:15:00Z,day_before,1440.0,6,player_receptions,1,987
+2026-12-03T01:20:01Z,props,26bf8e165d2d273ed0772a355f07ab16,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,early,5760.0,6,player_receptions,1,986
+2026-12-03T15:00:01Z,game_lines,,29 games,,morning,,,"spreads,totals",2,980
+2026-12-03T15:00:02Z,props,06e52a676b516186989e3b181a37c8a7,Kansas City Chiefs @ Los Angeles Rams,2026-12-04T01:15:00Z,morning,615.0,6,player_receptions|player_receptions_alternate,2,978
+2026-12-03T15:00:02Z,props,06e52a676b516186989e3b181a37c8a7,Kansas City Chiefs @ Los Angeles Rams,2026-12-04T01:15:00Z,morning_2,615.0,6,player_receptions|player_receptions_alternate,2,976
+2026-12-04T00:05:03Z,props,06e52a676b516186989e3b181a37c8a7,Kansas City Chiefs @ Los Angeles Rams,2026-12-04T01:15:00Z,inactives,69.9,6,player_receptions,1,975
+2026-12-04T00:50:02Z,props,06e52a676b516186989e3b181a37c8a7,Kansas City Chiefs @ Los Angeles Rams,2026-12-04T01:15:00Z,pre_30,25.0,6,player_receptions,1,974
+2026-12-04T01:05:08Z,props,06e52a676b516186989e3b181a37c8a7,Kansas City Chiefs @ Los Angeles Rams,2026-12-04T01:15:00Z,close,9.9,6,player_receptions|player_receptions_alternate,2,972
+2026-12-04T01:05:08Z,props,06e52a676b516186989e3b181a37c8a7,Kansas City Chiefs @ Los Angeles Rams,2026-12-04T01:15:00Z,close_2,9.9,6,player_receptions|player_receptions_alternate,2,970
+2026-12-04T01:20:02Z,props,0db4646c964ecdff19957373fe707546,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,early,5755.0,6,player_receptions,1,969
+2026-12-04T21:25:16Z,props,0236f9aa68d65ea03bd1ca025b749c20,Jacksonville Jaguars @ Chicago Bears,2026-12-06T18:00:00Z,manual,2674.7,6,player_receptions,1,964
+2026-12-04T21:25:17Z,props,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers @ New Orleans Saints,2026-12-06T18:00:00Z,manual,2674.7,6,player_receptions,1,963
+2026-12-04T21:25:17Z,props,a5495c3360b3bb13da76ba23a675c9ef,San Francisco 49ers @ New York Giants,2026-12-06T18:00:00Z,manual,2674.7,5,player_receptions,1,962
+2026-12-04T21:25:18Z,props,ae3429e95ee704c7fd001cade20072d0,Washington Commanders @ Tennessee Titans,2026-12-06T18:00:00Z,manual,2674.7,6,player_receptions,1,961
+2026-12-04T21:25:18Z,props,b447fab53534af892f98a74eae26c1c6,Cincinnati Bengals @ Cleveland Browns,2026-12-06T18:00:00Z,manual,2674.7,6,player_receptions,1,960
+2026-12-04T21:25:18Z,props,c94419ba8fb818fc36a5b21b526aab75,Detroit Lions @ Atlanta Falcons,2026-12-06T18:00:00Z,manual,2674.7,6,player_receptions,1,959
+2026-12-04T21:25:19Z,props,f8a92363386bd337975650879086cca6,Los Angeles Chargers @ Tampa Bay Buccaneers,2026-12-06T18:00:00Z,manual,2674.7,6,player_receptions,1,958
+2026-12-04T21:25:19Z,props,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins @ Denver Broncos,2026-12-06T21:05:00Z,manual,2859.7,6,player_receptions,1,957
+2026-12-04T21:25:19Z,props,f4897f48a5351881280f7598bd826408,Philadelphia Eagles @ Arizona Cardinals,2026-12-06T21:05:00Z,manual,2859.7,6,player_receptions,1,956
+2026-12-04T21:25:20Z,props,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills @ New England Patriots,2026-12-06T21:25:00Z,manual,2879.7,6,player_receptions,1,955
+2026-12-04T21:25:20Z,props,c186c605febd6370b292469c9151cfb3,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:00Z,manual,2879.7,6,player_receptions,1,954
+2026-12-04T21:25:21Z,props,26bf8e165d2d273ed0772a355f07ab16,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,manual,3114.6,6,player_receptions,1,953
+2026-12-04T21:51:40Z,props,0236f9aa68d65ea03bd1ca025b749c20,Jacksonville Jaguars @ Chicago Bears,2026-12-06T18:00:00Z,manual,2648.3,6,player_receptions,1,952
+2026-12-04T21:51:41Z,props,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers @ New Orleans Saints,2026-12-06T18:00:00Z,manual,2648.3,6,player_receptions,1,951
+2026-12-04T21:51:41Z,props,a5495c3360b3bb13da76ba23a675c9ef,San Francisco 49ers @ New York Giants,2026-12-06T18:00:00Z,manual,2648.3,5,player_receptions,1,950
+2026-12-04T21:51:41Z,props,ae3429e95ee704c7fd001cade20072d0,Washington Commanders @ Tennessee Titans,2026-12-06T18:00:00Z,manual,2648.3,6,player_receptions,1,949
+2026-12-04T21:51:42Z,props,b447fab53534af892f98a74eae26c1c6,Cincinnati Bengals @ Cleveland Browns,2026-12-06T18:00:00Z,manual,2648.3,6,player_receptions,1,948
+2026-12-04T21:51:42Z,props,c94419ba8fb818fc36a5b21b526aab75,Detroit Lions @ Atlanta Falcons,2026-12-06T18:00:00Z,manual,2648.3,6,player_receptions,1,947
+2026-12-04T21:51:43Z,props,f8a92363386bd337975650879086cca6,Los Angeles Chargers @ Tampa Bay Buccaneers,2026-12-06T18:00:00Z,manual,2648.3,6,player_receptions,1,946
+2026-12-04T21:51:43Z,props,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins @ Denver Broncos,2026-12-06T21:05:00Z,manual,2833.3,6,player_receptions,1,945
+2026-12-04T21:51:43Z,props,f4897f48a5351881280f7598bd826408,Philadelphia Eagles @ Arizona Cardinals,2026-12-06T21:05:00Z,manual,2833.3,6,player_receptions,1,944
+2026-12-04T21:51:44Z,props,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills @ New England Patriots,2026-12-06T21:25:00Z,manual,2853.3,6,player_receptions,1,943
+2026-12-04T21:51:44Z,props,c186c605febd6370b292469c9151cfb3,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:00Z,manual,2853.3,6,player_receptions,1,942
+2026-12-04T21:51:44Z,props,26bf8e165d2d273ed0772a355f07ab16,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,manual,3088.3,6,player_receptions,1,941
+2026-12-05T04:05:36Z,props,0236f9aa68d65ea03bd1ca025b749c20,Jacksonville Jaguars @ Chicago Bears,2026-12-06T18:00:00Z,manual,2274.4,6,player_receptions,1,940
+2026-12-05T04:05:36Z,props,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers @ New Orleans Saints,2026-12-06T18:00:00Z,manual,2274.4,6,player_receptions,1,939
+2026-12-05T04:05:37Z,props,a5495c3360b3bb13da76ba23a675c9ef,San Francisco 49ers @ New York Giants,2026-12-06T18:00:00Z,manual,2274.4,5,player_receptions,1,938
+2026-12-05T04:05:37Z,props,ae3429e95ee704c7fd001cade20072d0,Washington Commanders @ Tennessee Titans,2026-12-06T18:00:00Z,manual,2274.4,6,player_receptions,1,937
+2026-12-05T04:05:37Z,props,b447fab53534af892f98a74eae26c1c6,Cincinnati Bengals @ Cleveland Browns,2026-12-06T18:00:00Z,manual,2274.4,6,player_receptions,1,936
+2026-12-05T04:05:38Z,props,c94419ba8fb818fc36a5b21b526aab75,Detroit Lions @ Atlanta Falcons,2026-12-06T18:00:00Z,manual,2274.4,6,player_receptions,1,935
+2026-12-05T04:05:38Z,props,f8a92363386bd337975650879086cca6,Los Angeles Chargers @ Tampa Bay Buccaneers,2026-12-06T18:00:00Z,manual,2274.4,6,player_receptions,1,934
+2026-12-05T04:05:38Z,props,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins @ Denver Broncos,2026-12-06T21:05:00Z,manual,2459.4,6,player_receptions,1,933
+2026-12-05T04:05:39Z,props,f4897f48a5351881280f7598bd826408,Philadelphia Eagles @ Arizona Cardinals,2026-12-06T21:05:00Z,manual,2459.3,6,player_receptions,1,932
+2026-12-05T04:05:39Z,props,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills @ New England Patriots,2026-12-06T21:25:00Z,manual,2479.3,6,player_receptions,1,931
+2026-12-05T04:05:39Z,props,c186c605febd6370b292469c9151cfb3,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:00Z,manual,2479.3,6,player_receptions,1,930
+2026-12-05T04:05:40Z,props,26bf8e165d2d273ed0772a355f07ab16,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,manual,2714.3,6,player_receptions,1,929
+2026-12-05T04:05:40Z,props,0db4646c964ecdff19957373fe707546,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,manual,4149.3,6,player_receptions,1,928
+2026-12-05T05:40:55Z,props,0236f9aa68d65ea03bd1ca025b749c20,Jacksonville Jaguars @ Chicago Bears,2026-12-06T18:00:00Z,manual,2179.1,6,player_receptions,1,927
+2026-12-05T05:40:56Z,props,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers @ New Orleans Saints,2026-12-06T18:00:00Z,manual,2179.1,6,player_receptions,1,926
+2026-12-05T05:40:56Z,props,a5495c3360b3bb13da76ba23a675c9ef,San Francisco 49ers @ New York Giants,2026-12-06T18:00:00Z,manual,2179.1,6,player_receptions,1,925
+2026-12-05T05:40:56Z,props,ae3429e95ee704c7fd001cade20072d0,Washington Commanders @ Tennessee Titans,2026-12-06T18:00:00Z,manual,2179.1,6,player_receptions,1,924
+2026-12-05T05:40:57Z,props,b447fab53534af892f98a74eae26c1c6,Cincinnati Bengals @ Cleveland Browns,2026-12-06T18:00:00Z,manual,2179.0,6,player_receptions,1,923
+2026-12-05T05:40:57Z,props,c94419ba8fb818fc36a5b21b526aab75,Detroit Lions @ Atlanta Falcons,2026-12-06T18:00:00Z,manual,2179.0,6,player_receptions,1,922
+2026-12-05T05:40:57Z,props,f8a92363386bd337975650879086cca6,Los Angeles Chargers @ Tampa Bay Buccaneers,2026-12-06T18:00:00Z,manual,2179.0,6,player_receptions,1,921
+2026-12-05T05:40:58Z,props,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins @ Denver Broncos,2026-12-06T21:05:00Z,manual,2364.0,6,player_receptions,1,920
+2026-12-05T05:40:58Z,props,f4897f48a5351881280f7598bd826408,Philadelphia Eagles @ Arizona Cardinals,2026-12-06T21:05:00Z,manual,2364.0,6,player_receptions,1,919
+2026-12-05T05:40:58Z,props,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills @ New England Patriots,2026-12-06T21:25:00Z,manual,2384.0,6,player_receptions,1,918
+2026-12-05T05:40:59Z,props,c186c605febd6370b292469c9151cfb3,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:00Z,manual,2384.0,6,player_receptions,1,917
+2026-12-05T05:40:59Z,props,26bf8e165d2d273ed0772a355f07ab16,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,manual,2619.0,6,player_receptions,1,916
+2026-12-05T05:41:00Z,props,0db4646c964ecdff19957373fe707546,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,manual,4054.0,6,player_receptions,1,915
+2026-12-05T18:06:57Z,props,c94419ba8fb818fc36a5b21b526aab75,Detroit Lions @ Atlanta Falcons,2026-12-06T18:00:00Z,day_before,1433.0,6,player_receptions,1,910
+2026-12-05T18:23:19Z,props,0236f9aa68d65ea03bd1ca025b749c20,Jacksonville Jaguars @ Chicago Bears,2026-12-06T18:00:00Z,day_before,1416.7,6,player_receptions,1,909
+2026-12-05T18:23:19Z,props,b447fab53534af892f98a74eae26c1c6,Cincinnati Bengals @ Cleveland Browns,2026-12-06T18:00:00Z,day_before,1416.7,6,player_receptions,1,908
+2026-12-05T18:23:20Z,props,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers @ New Orleans Saints,2026-12-06T18:00:00Z,day_before,1416.7,6,player_receptions,1,907
+2026-12-05T18:23:20Z,props,f8a92363386bd337975650879086cca6,Los Angeles Chargers @ Tampa Bay Buccaneers,2026-12-06T18:00:00Z,day_before,1416.7,6,player_receptions,1,906
+2026-12-05T18:23:21Z,props,a5495c3360b3bb13da76ba23a675c9ef,San Francisco 49ers @ New York Giants,2026-12-06T18:00:00Z,day_before,1416.6,6,player_receptions,1,905
+2026-12-05T18:23:21Z,props,ae3429e95ee704c7fd001cade20072d0,Washington Commanders @ Tennessee Titans,2026-12-06T18:00:00Z,day_before,1416.6,6,player_receptions,1,904
+2026-12-05T19:26:25Z,props,0236f9aa68d65ea03bd1ca025b749c20,Jacksonville Jaguars @ Chicago Bears,2026-12-06T18:00:00Z,manual,1353.6,6,player_receptions,1,903
+2026-12-05T19:26:25Z,props,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers @ New Orleans Saints,2026-12-06T18:00:00Z,manual,1353.6,6,player_receptions,1,902
+2026-12-05T19:26:25Z,props,a5495c3360b3bb13da76ba23a675c9ef,San Francisco 49ers @ New York Giants,2026-12-06T18:00:00Z,manual,1353.6,6,player_receptions,1,901
+2026-12-05T19:26:26Z,props,ae3429e95ee704c7fd001cade20072d0,Washington Commanders @ Tennessee Titans,2026-12-06T18:00:00Z,manual,1353.6,6,player_receptions,1,900
+2026-12-05T19:26:26Z,props,b447fab53534af892f98a74eae26c1c6,Cincinnati Bengals @ Cleveland Browns,2026-12-06T18:00:00Z,manual,1353.6,6,player_receptions,1,899
+2026-12-05T19:26:26Z,props,c94419ba8fb818fc36a5b21b526aab75,Detroit Lions @ Atlanta Falcons,2026-12-06T18:00:00Z,manual,1353.6,6,player_receptions,1,898
+2026-12-05T19:26:26Z,props,f8a92363386bd337975650879086cca6,Los Angeles Chargers @ Tampa Bay Buccaneers,2026-12-06T18:00:00Z,manual,1353.6,6,player_receptions,1,897
+2026-12-05T19:26:27Z,props,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins @ Denver Broncos,2026-12-06T21:05:00Z,manual,1538.5,6,player_receptions,1,896
+2026-12-05T19:26:27Z,props,f4897f48a5351881280f7598bd826408,Philadelphia Eagles @ Arizona Cardinals,2026-12-06T21:05:00Z,manual,1538.5,6,player_receptions,1,895
+2026-12-05T19:26:28Z,props,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills @ New England Patriots,2026-12-06T21:25:00Z,manual,1558.5,6,player_receptions,1,894
+2026-12-05T19:26:28Z,props,c186c605febd6370b292469c9151cfb3,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:00Z,manual,1558.5,6,player_receptions,1,893
+2026-12-05T19:26:28Z,props,26bf8e165d2d273ed0772a355f07ab16,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,manual,1793.5,6,player_receptions,1,892
+2026-12-05T19:26:28Z,props,0db4646c964ecdff19957373fe707546,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,manual,3228.5,6,player_receptions,1,891
+2026-12-05T20:32:27Z,props,0236f9aa68d65ea03bd1ca025b749c20,Jacksonville Jaguars @ Chicago Bears,2026-12-06T18:00:00Z,manual,1287.5,6,player_receptions,1,890
+2026-12-05T20:32:28Z,props,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers @ New Orleans Saints,2026-12-06T18:00:00Z,manual,1287.5,6,player_receptions,1,889
+2026-12-05T20:32:28Z,props,a5495c3360b3bb13da76ba23a675c9ef,San Francisco 49ers @ New York Giants,2026-12-06T18:00:00Z,manual,1287.5,6,player_receptions,1,888
+2026-12-05T20:32:28Z,props,ae3429e95ee704c7fd001cade20072d0,Washington Commanders @ Tennessee Titans,2026-12-06T18:00:00Z,manual,1287.5,6,player_receptions,1,887
+2026-12-05T20:32:29Z,props,b447fab53534af892f98a74eae26c1c6,Cincinnati Bengals @ Cleveland Browns,2026-12-06T18:00:00Z,manual,1287.5,6,player_receptions,1,886
+2026-12-05T20:32:29Z,props,c94419ba8fb818fc36a5b21b526aab75,Detroit Lions @ Atlanta Falcons,2026-12-06T18:00:00Z,manual,1287.5,6,player_receptions,1,885
+2026-12-05T20:32:30Z,props,f8a92363386bd337975650879086cca6,Los Angeles Chargers @ Tampa Bay Buccaneers,2026-12-06T18:00:00Z,manual,1287.5,6,player_receptions,1,884
+2026-12-05T20:32:30Z,props,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins @ Denver Broncos,2026-12-06T21:05:00Z,manual,1472.5,6,player_receptions,1,883
+2026-12-05T20:32:30Z,props,f4897f48a5351881280f7598bd826408,Philadelphia Eagles @ Arizona Cardinals,2026-12-06T21:05:00Z,manual,1472.5,6,player_receptions,1,882
+2026-12-05T20:32:31Z,props,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills @ New England Patriots,2026-12-06T21:25:00Z,manual,1492.5,6,player_receptions,1,881
+2026-12-05T20:32:31Z,props,c186c605febd6370b292469c9151cfb3,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:00Z,manual,1492.5,6,player_receptions,1,880
+2026-12-05T20:32:32Z,props,26bf8e165d2d273ed0772a355f07ab16,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,manual,1727.5,6,player_receptions,1,879
+2026-12-05T20:32:32Z,props,0db4646c964ecdff19957373fe707546,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,manual,3162.5,6,player_receptions,1,878
+2026-12-05T21:05:02Z,props,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins @ Denver Broncos,2026-12-06T21:05:00Z,day_before,1440.0,6,player_receptions,1,877
+2026-12-05T21:05:02Z,props,f4897f48a5351881280f7598bd826408,Philadelphia Eagles @ Arizona Cardinals,2026-12-06T21:05:00Z,day_before,1440.0,6,player_receptions,1,876
+2026-12-05T21:35:02Z,props,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills @ New England Patriots,2026-12-06T21:25:00Z,day_before,1430.0,6,player_receptions,1,875
+2026-12-05T21:35:02Z,props,c186c605febd6370b292469c9151cfb3,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:00Z,day_before,1430.0,6,player_receptions,1,874
+2026-12-06T01:20:02Z,props,26bf8e165d2d273ed0772a355f07ab16,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,day_before,1440.0,6,player_receptions,1,873
+2026-12-06T15:00:44Z,props,0236f9aa68d65ea03bd1ca025b749c20,Jacksonville Jaguars @ Chicago Bears,2026-12-06T18:00:00Z,manual,179.3,6,player_receptions,1,868
+2026-12-06T15:00:44Z,props,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers @ New Orleans Saints,2026-12-06T18:00:00Z,manual,179.3,6,player_receptions,1,867
+2026-12-06T15:00:45Z,props,a5495c3360b3bb13da76ba23a675c9ef,San Francisco 49ers @ New York Giants,2026-12-06T18:00:00Z,manual,179.2,6,player_receptions,1,866
+2026-12-06T15:00:45Z,props,ae3429e95ee704c7fd001cade20072d0,Washington Commanders @ Tennessee Titans,2026-12-06T18:00:00Z,manual,179.2,6,player_receptions,1,865
+2026-12-06T15:00:45Z,props,b447fab53534af892f98a74eae26c1c6,Cincinnati Bengals @ Cleveland Browns,2026-12-06T18:00:00Z,manual,179.2,6,player_receptions,1,864
+2026-12-06T15:00:46Z,props,c94419ba8fb818fc36a5b21b526aab75,Detroit Lions @ Atlanta Falcons,2026-12-06T18:00:00Z,manual,179.2,6,player_receptions,1,863
+2026-12-06T15:00:46Z,props,f8a92363386bd337975650879086cca6,Los Angeles Chargers @ Tampa Bay Buccaneers,2026-12-06T18:00:00Z,manual,179.2,6,player_receptions,1,862
+2026-12-06T15:00:47Z,props,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins @ Denver Broncos,2026-12-06T21:05:00Z,manual,364.2,6,player_receptions,1,861
+2026-12-06T15:00:47Z,props,f4897f48a5351881280f7598bd826408,Philadelphia Eagles @ Arizona Cardinals,2026-12-06T21:05:00Z,manual,364.2,6,player_receptions,1,860
+2026-12-06T15:00:47Z,props,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills @ New England Patriots,2026-12-06T21:25:00Z,manual,384.2,6,player_receptions,1,859
+2026-12-06T15:00:48Z,props,c186c605febd6370b292469c9151cfb3,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:00Z,manual,384.2,6,player_receptions,1,858
+2026-12-06T15:00:48Z,props,26bf8e165d2d273ed0772a355f07ab16,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,manual,619.2,6,player_receptions,1,857
+2026-12-06T15:00:49Z,props,0db4646c964ecdff19957373fe707546,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,manual,2054.2,6,player_receptions,1,856
+2026-12-06T15:05:02Z,game_lines,,27 games,,morning,,,"spreads,totals",2,854
+2026-12-06T15:05:02Z,props,c94419ba8fb818fc36a5b21b526aab75,Detroit Lions @ Atlanta Falcons,2026-12-06T18:00:00Z,morning,175.0,6,player_receptions|player_receptions_alternate,2,852
+2026-12-06T15:05:03Z,props,0236f9aa68d65ea03bd1ca025b749c20,Jacksonville Jaguars @ Chicago Bears,2026-12-06T18:00:00Z,morning,174.9,6,player_receptions|player_receptions_alternate,2,850
+2026-12-06T15:05:03Z,props,b447fab53534af892f98a74eae26c1c6,Cincinnati Bengals @ Cleveland Browns,2026-12-06T18:00:00Z,morning,174.9,6,player_receptions|player_receptions_alternate,2,848
+2026-12-06T15:05:03Z,props,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers @ New Orleans Saints,2026-12-06T18:00:00Z,morning,174.9,6,player_receptions|player_receptions_alternate,2,846
+2026-12-06T15:05:04Z,props,f8a92363386bd337975650879086cca6,Los Angeles Chargers @ Tampa Bay Buccaneers,2026-12-06T18:00:00Z,morning,174.9,6,player_receptions|player_receptions_alternate,2,844
+2026-12-06T15:05:04Z,props,a5495c3360b3bb13da76ba23a675c9ef,San Francisco 49ers @ New York Giants,2026-12-06T18:00:00Z,morning,174.9,6,player_receptions|player_receptions_alternate,2,842
+2026-12-06T15:05:04Z,props,ae3429e95ee704c7fd001cade20072d0,Washington Commanders @ Tennessee Titans,2026-12-06T18:00:00Z,morning,174.9,6,player_receptions|player_receptions_alternate,2,840
+2026-12-06T15:05:05Z,props,c94419ba8fb818fc36a5b21b526aab75,Detroit Lions @ Atlanta Falcons,2026-12-06T18:00:00Z,morning_2,174.9,6,player_receptions|player_receptions_alternate,2,838
+2026-12-06T15:05:05Z,props,0236f9aa68d65ea03bd1ca025b749c20,Jacksonville Jaguars @ Chicago Bears,2026-12-06T18:00:00Z,morning_2,174.9,6,player_receptions|player_receptions_alternate,2,836
+2026-12-06T15:05:05Z,props,b447fab53534af892f98a74eae26c1c6,Cincinnati Bengals @ Cleveland Browns,2026-12-06T18:00:00Z,morning_2,174.9,6,player_receptions|player_receptions_alternate,2,834
+2026-12-06T15:05:06Z,props,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers @ New Orleans Saints,2026-12-06T18:00:00Z,morning_2,174.9,6,player_receptions|player_receptions_alternate,2,832
+2026-12-06T15:05:06Z,props,f8a92363386bd337975650879086cca6,Los Angeles Chargers @ Tampa Bay Buccaneers,2026-12-06T18:00:00Z,morning_2,174.9,6,player_receptions|player_receptions_alternate,2,830
+2026-12-06T15:05:06Z,props,a5495c3360b3bb13da76ba23a675c9ef,San Francisco 49ers @ New York Giants,2026-12-06T18:00:00Z,morning_2,174.9,6,player_receptions|player_receptions_alternate,2,828
+2026-12-06T15:05:07Z,props,ae3429e95ee704c7fd001cade20072d0,Washington Commanders @ Tennessee Titans,2026-12-06T18:00:00Z,morning_2,174.9,6,player_receptions|player_receptions_alternate,2,826
+2026-12-06T15:05:07Z,props,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins @ Denver Broncos,2026-12-06T21:05:00Z,morning,359.9,6,player_receptions|player_receptions_alternate,2,824
+2026-12-06T15:05:08Z,props,f4897f48a5351881280f7598bd826408,Philadelphia Eagles @ Arizona Cardinals,2026-12-06T21:05:00Z,morning,359.9,6,player_receptions|player_receptions_alternate,2,822
+2026-12-06T15:05:08Z,props,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins @ Denver Broncos,2026-12-06T21:05:00Z,morning_2,359.9,6,player_receptions|player_receptions_alternate,2,820
+2026-12-06T15:05:09Z,props,f4897f48a5351881280f7598bd826408,Philadelphia Eagles @ Arizona Cardinals,2026-12-06T21:05:00Z,morning_2,359.8,6,player_receptions|player_receptions_alternate,2,818
+2026-12-06T15:05:09Z,props,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills @ New England Patriots,2026-12-06T21:25:00Z,morning,379.8,6,player_receptions|player_receptions_alternate,2,816
+2026-12-06T15:05:09Z,props,c186c605febd6370b292469c9151cfb3,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:00Z,morning,379.8,6,player_receptions|player_receptions_alternate,2,814
+2026-12-06T15:05:10Z,props,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills @ New England Patriots,2026-12-06T21:25:00Z,morning_2,379.8,6,player_receptions|player_receptions_alternate,2,812
+2026-12-06T15:05:10Z,props,c186c605febd6370b292469c9151cfb3,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:00Z,morning_2,379.8,6,player_receptions|player_receptions_alternate,2,810
+2026-12-06T15:05:10Z,props,26bf8e165d2d273ed0772a355f07ab16,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,morning,614.8,6,player_receptions|player_receptions_alternate,2,808
+2026-12-06T15:05:11Z,props,26bf8e165d2d273ed0772a355f07ab16,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,morning_2,614.8,6,player_receptions|player_receptions_alternate,2,806
+2026-12-06T16:50:02Z,props,c94419ba8fb818fc36a5b21b526aab75,Detroit Lions @ Atlanta Falcons,2026-12-06T18:00:00Z,inactives,70.0,6,player_receptions,1,805
+2026-12-06T16:50:02Z,props,0236f9aa68d65ea03bd1ca025b749c20,Jacksonville Jaguars @ Chicago Bears,2026-12-06T18:00:00Z,inactives,70.0,6,player_receptions,1,804
+2026-12-06T16:50:03Z,props,b447fab53534af892f98a74eae26c1c6,Cincinnati Bengals @ Cleveland Browns,2026-12-06T18:00:00Z,inactives,69.9,6,player_receptions,1,803
+2026-12-06T16:50:03Z,props,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers @ New Orleans Saints,2026-12-06T18:00:00Z,inactives,69.9,6,player_receptions,1,802
+2026-12-06T16:50:03Z,props,f8a92363386bd337975650879086cca6,Los Angeles Chargers @ Tampa Bay Buccaneers,2026-12-06T18:00:00Z,inactives,69.9,6,player_receptions,1,801
+2026-12-06T16:50:04Z,props,a5495c3360b3bb13da76ba23a675c9ef,San Francisco 49ers @ New York Giants,2026-12-06T18:00:00Z,inactives,69.9,6,player_receptions,1,800
+2026-12-06T16:50:04Z,props,ae3429e95ee704c7fd001cade20072d0,Washington Commanders @ Tennessee Titans,2026-12-06T18:00:00Z,inactives,69.9,6,player_receptions,1,799
+2026-12-06T17:35:02Z,props,c94419ba8fb818fc36a5b21b526aab75,Detroit Lions @ Atlanta Falcons,2026-12-06T18:00:00Z,pre_30,25.0,6,player_receptions,1,798
+2026-12-06T17:35:03Z,props,0236f9aa68d65ea03bd1ca025b749c20,Jacksonville Jaguars @ Chicago Bears,2026-12-06T18:00:00Z,pre_30,24.9,6,player_receptions,1,797
+2026-12-06T17:35:03Z,props,b447fab53534af892f98a74eae26c1c6,Cincinnati Bengals @ Cleveland Browns,2026-12-06T18:00:00Z,pre_30,24.9,6,player_receptions,1,796
+2026-12-06T17:35:03Z,props,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers @ New Orleans Saints,2026-12-06T18:00:00Z,pre_30,24.9,6,player_receptions,1,795
+2026-12-06T17:35:04Z,props,f8a92363386bd337975650879086cca6,Los Angeles Chargers @ Tampa Bay Buccaneers,2026-12-06T18:00:00Z,pre_30,24.9,6,player_receptions,1,794
+2026-12-06T17:35:04Z,props,a5495c3360b3bb13da76ba23a675c9ef,San Francisco 49ers @ New York Giants,2026-12-06T18:00:00Z,pre_30,24.9,6,player_receptions,1,793
+2026-12-06T17:35:04Z,props,ae3429e95ee704c7fd001cade20072d0,Washington Commanders @ Tennessee Titans,2026-12-06T18:00:00Z,pre_30,24.9,6,player_receptions,1,792
+2026-12-06T17:50:03Z,props,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers @ New Orleans Saints,2026-12-06T18:00:00Z,close,9.9,6,player_receptions|player_receptions_alternate,2,790
+2026-12-06T17:50:04Z,props,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers @ New Orleans Saints,2026-12-06T18:00:00Z,close_2,9.9,6,player_receptions|player_receptions_alternate,2,788
+2026-12-06T19:50:04Z,props,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins @ Denver Broncos,2026-12-06T21:05:00Z,inactives,74.9,6,player_receptions,1,787
+2026-12-06T19:50:05Z,props,f4897f48a5351881280f7598bd826408,Philadelphia Eagles @ Arizona Cardinals,2026-12-06T21:05:00Z,inactives,74.9,6,player_receptions,1,786
+2026-12-06T20:20:04Z,props,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills @ New England Patriots,2026-12-06T21:25:00Z,inactives,64.9,6,player_receptions,1,785
+2026-12-06T20:20:04Z,props,c186c605febd6370b292469c9151cfb3,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:00Z,inactives,64.9,6,player_receptions,1,784
+2026-12-06T20:35:03Z,props,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins @ Denver Broncos,2026-12-06T21:05:00Z,pre_30,29.9,6,player_receptions,1,783
+2026-12-06T20:35:04Z,props,f4897f48a5351881280f7598bd826408,Philadelphia Eagles @ Arizona Cardinals,2026-12-06T21:05:00Z,pre_30,29.9,6,player_receptions,1,782
+2026-12-06T21:05:03Z,props,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills @ New England Patriots,2026-12-06T21:25:00Z,pre_30,19.9,6,player_receptions,1,781
+2026-12-06T21:05:04Z,props,c186c605febd6370b292469c9151cfb3,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:00Z,pre_30,19.9,6,player_receptions,1,780
+2026-12-06T21:20:03Z,props,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills @ New England Patriots,2026-12-06T21:25:00Z,close,4.9,6,player_receptions|player_receptions_alternate,2,778
+2026-12-06T21:20:03Z,props,c186c605febd6370b292469c9151cfb3,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:00Z,close,4.9,6,player_receptions|player_receptions_alternate,2,776
+2026-12-06T21:20:04Z,props,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills @ New England Patriots,2026-12-06T21:25:00Z,close_2,4.9,6,player_receptions|player_receptions_alternate,2,774
+2026-12-06T21:20:04Z,props,c186c605febd6370b292469c9151cfb3,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:00Z,close_2,4.9,6,player_receptions|player_receptions_alternate,2,772
+2026-12-07T00:32:42Z,props,26bf8e165d2d273ed0772a355f07ab16,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,inactives,47.3,6,player_receptions,1,771
+2026-12-07T00:50:02Z,props,26bf8e165d2d273ed0772a355f07ab16,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,pre_30,30.0,6,player_receptions,1,770
+2026-12-07T01:20:02Z,props,0db4646c964ecdff19957373fe707546,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,day_before,1435.0,6,player_receptions,1,769
+2026-12-07T01:20:03Z,props,01548e41e7ba5318bb25c9bc2a32f73d,Minnesota Vikings @ New England Patriots,2026-12-11T01:15:00Z,early,5754.9,0,,0,769
+2026-12-07T07:35:02Z,props,01548e41e7ba5318bb25c9bc2a32f73d,Minnesota Vikings @ New England Patriots,2026-12-11T01:15:00Z,early,5380.0,2,player_receptions,1,768
+2026-12-07T15:05:02Z,game_lines,,16 games,,morning,,,"spreads,totals",2,762
+2026-12-07T15:05:02Z,props,0db4646c964ecdff19957373fe707546,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,morning,610.0,6,player_receptions|player_receptions_alternate,2,760
+2026-12-07T15:05:03Z,props,0db4646c964ecdff19957373fe707546,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,morning_2,609.9,6,player_receptions|player_receptions_alternate,2,758
+2026-12-07T15:12:23Z,props,0db4646c964ecdff19957373fe707546,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,manual,602.6,6,player_receptions,1,757
+2026-12-08T00:05:02Z,props,0db4646c964ecdff19957373fe707546,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,inactives,70.0,6,player_receptions,1,756
+2026-12-08T00:50:02Z,props,0db4646c964ecdff19957373fe707546,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,pre_30,25.0,6,player_receptions,1,755
+2026-12-08T01:05:02Z,props,0db4646c964ecdff19957373fe707546,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,close,10.0,6,player_receptions|player_receptions_alternate,2,753
+2026-12-08T01:05:03Z,props,0db4646c964ecdff19957373fe707546,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,close_2,9.9,6,player_receptions|player_receptions_alternate,2,751
+2026-12-09T19:40:54Z,props,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons @ Cleveland Browns,2026-12-13T18:00:00Z,early,5659.1,4,player_receptions,1,742
+2026-12-09T19:40:55Z,props,bec99e2f2b4c80e345731d69ee38d831,Tampa Bay Buccaneers @ Baltimore Ravens,2026-12-13T18:00:00Z,early,5659.1,4,player_receptions,1,741
+2026-12-09T19:40:56Z,props,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints @ Carolina Panthers,2026-12-13T18:00:00Z,early,5659.1,6,player_receptions,1,740
+2026-12-09T19:40:56Z,props,2c6added7199a59f1e9dae8492c29da4,Chicago Bears @ Miami Dolphins,2026-12-13T18:00:00Z,early,5659.1,3,player_receptions,1,739
+2026-12-09T19:40:57Z,props,5185ace33aebc87d39074147940f2fa5,Denver Broncos @ New York Jets,2026-12-13T18:00:00Z,early,5659.0,5,player_receptions,1,738
+2026-12-09T19:40:58Z,props,a31f461ccd92e1072f23ccfae281ae9a,Tennessee Titans @ Detroit Lions,2026-12-13T18:00:00Z,early,5659.0,5,player_receptions,1,737
+2026-12-09T19:40:58Z,props,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans @ Washington Commanders,2026-12-13T18:00:00Z,early,5659.0,3,player_receptions,1,736
+2026-12-09T19:40:59Z,props,45203f985f8d1567ad19b0617dd267f8,Indianapolis Colts @ Philadelphia Eagles,2026-12-13T18:00:00Z,early,5659.0,4,player_receptions,1,735
+2026-12-09T19:40:59Z,props,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,Kansas City Chiefs @ Cincinnati Bengals,2026-12-13T18:00:00Z,early,5659.0,6,player_receptions,1,734
+2026-12-10T01:25:12Z,props,01548e41e7ba5318bb25c9bc2a32f73d,Minnesota Vikings @ New England Patriots,2026-12-11T01:15:00Z,day_before,1429.8,6,player_receptions,1,733
+2026-12-10T01:25:13Z,props,484c491dc1dee090d740ba077b7d9709,Los Angeles Chargers @ Las Vegas Raiders,2026-12-13T21:05:00Z,early,5499.8,6,player_receptions,1,732
+2026-12-10T01:25:13Z,props,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams @ San Francisco 49ers,2026-12-13T21:25:00Z,early,5519.8,6,player_receptions,1,731
+2026-12-10T01:25:14Z,props,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants @ Seattle Seahawks,2026-12-13T21:25:00Z,early,5519.8,6,player_receptions,1,730
+2026-12-10T01:25:14Z,props,c4877c048defcb80e0ab37c0688f37f6,Buffalo Bills @ Green Bay Packers,2026-12-14T01:20:00Z,early,5754.8,3,player_receptions,1,729
+2026-12-10T17:37:29Z,props,01548e41e7ba5318bb25c9bc2a32f73d,Minnesota Vikings @ New England Patriots,2026-12-11T01:15:00Z,manual,457.5,6,player_receptions,1,724
+2026-12-11T00:00:03Z,props,01548e41e7ba5318bb25c9bc2a32f73d,Minnesota Vikings @ New England Patriots,2026-12-11T01:15:00Z,inactives,74.9,6,player_receptions,1,723
+2026-12-11T00:45:02Z,props,01548e41e7ba5318bb25c9bc2a32f73d,Minnesota Vikings @ New England Patriots,2026-12-11T01:15:00Z,pre_30,30.0,6,player_receptions,1,722
+2026-12-11T01:15:02Z,props,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers @ Jacksonville Jaguars,2026-12-15T01:15:00Z,early,5760.0,6,player_receptions,1,721
+2026-12-12T18:15:03Z,props,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons @ Cleveland Browns,2026-12-13T18:00:00Z,day_before,1424.9,6,player_receptions,1,712
+2026-12-12T18:15:04Z,props,bec99e2f2b4c80e345731d69ee38d831,Tampa Bay Buccaneers @ Baltimore Ravens,2026-12-13T18:00:00Z,day_before,1424.9,6,player_receptions,1,711
+2026-12-12T18:15:05Z,props,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints @ Carolina Panthers,2026-12-13T18:00:00Z,day_before,1424.9,6,player_receptions,1,710
+2026-12-12T18:15:06Z,props,2c6added7199a59f1e9dae8492c29da4,Chicago Bears @ Miami Dolphins,2026-12-13T18:00:00Z,day_before,1424.9,6,player_receptions,1,709
+2026-12-12T18:15:06Z,props,5185ace33aebc87d39074147940f2fa5,Denver Broncos @ New York Jets,2026-12-13T18:00:00Z,day_before,1424.9,6,player_receptions,1,708
+2026-12-12T18:15:07Z,props,a31f461ccd92e1072f23ccfae281ae9a,Tennessee Titans @ Detroit Lions,2026-12-13T18:00:00Z,day_before,1424.9,6,player_receptions,1,707
+2026-12-12T18:15:07Z,props,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans @ Washington Commanders,2026-12-13T18:00:00Z,day_before,1424.9,6,player_receptions,1,706
+2026-12-12T18:15:08Z,props,45203f985f8d1567ad19b0617dd267f8,Indianapolis Colts @ Philadelphia Eagles,2026-12-13T18:00:00Z,day_before,1424.9,6,player_receptions,1,705
+2026-12-12T18:15:09Z,props,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,Kansas City Chiefs @ Cincinnati Bengals,2026-12-13T18:00:00Z,day_before,1424.8,6,player_receptions,1,704
+2026-12-12T18:22:58Z,props,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,Kansas City Chiefs @ Cincinnati Bengals,2026-12-13T18:00:00Z,manual,1417.0,6,player_receptions,1,703
+2026-12-12T18:22:59Z,props,2c6added7199a59f1e9dae8492c29da4,Chicago Bears @ Miami Dolphins,2026-12-13T18:00:00Z,manual,1417.0,6,player_receptions,1,702
+2026-12-12T18:22:59Z,props,45203f985f8d1567ad19b0617dd267f8,Indianapolis Colts @ Philadelphia Eagles,2026-12-13T18:00:00Z,manual,1417.0,6,player_receptions,1,701
+2026-12-12T18:22:59Z,props,5185ace33aebc87d39074147940f2fa5,Denver Broncos @ New York Jets,2026-12-13T18:00:00Z,manual,1417.0,6,player_receptions,1,700
+2026-12-12T18:23:00Z,props,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans @ Washington Commanders,2026-12-13T18:00:00Z,manual,1417.0,6,player_receptions,1,699
+2026-12-12T18:23:00Z,props,a31f461ccd92e1072f23ccfae281ae9a,Tennessee Titans @ Detroit Lions,2026-12-13T18:00:00Z,manual,1417.0,6,player_receptions,1,698
+2026-12-12T18:23:00Z,props,bec99e2f2b4c80e345731d69ee38d831,Tampa Bay Buccaneers @ Baltimore Ravens,2026-12-13T18:00:00Z,manual,1417.0,6,player_receptions,1,697
+2026-12-12T18:23:01Z,props,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints @ Carolina Panthers,2026-12-13T18:00:00Z,manual,1417.0,6,player_receptions,1,696
+2026-12-12T18:23:01Z,props,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons @ Cleveland Browns,2026-12-13T18:00:00Z,manual,1417.0,6,player_receptions,1,695
+2026-12-12T18:23:01Z,props,484c491dc1dee090d740ba077b7d9709,Los Angeles Chargers @ Las Vegas Raiders,2026-12-13T21:05:00Z,manual,1602.0,6,player_receptions,1,694
+2026-12-12T18:23:02Z,props,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams @ San Francisco 49ers,2026-12-13T21:25:00Z,manual,1622.0,6,player_receptions,1,693
+2026-12-12T18:23:02Z,props,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants @ Seattle Seahawks,2026-12-13T21:25:00Z,manual,1622.0,6,player_receptions,1,692
+2026-12-12T18:23:02Z,props,c4877c048defcb80e0ab37c0688f37f6,Buffalo Bills @ Green Bay Packers,2026-12-14T01:20:00Z,manual,1857.0,6,player_receptions,1,691
+2026-12-12T18:23:03Z,props,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers @ Jacksonville Jaguars,2026-12-15T01:15:00Z,manual,3291.9,6,player_receptions,1,690
+2026-12-13T01:40:31Z,props,484c491dc1dee090d740ba077b7d9709,Los Angeles Chargers @ Las Vegas Raiders,2026-12-13T21:05:00Z,day_before,1164.5,6,player_receptions,1,689
+2026-12-13T01:40:31Z,props,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams @ San Francisco 49ers,2026-12-13T21:25:00Z,day_before,1184.5,6,player_receptions,1,688
+2026-12-13T01:40:32Z,props,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants @ Seattle Seahawks,2026-12-13T21:25:00Z,day_before,1184.5,6,player_receptions,1,687
+2026-12-13T01:40:32Z,props,c4877c048defcb80e0ab37c0688f37f6,Buffalo Bills @ Green Bay Packers,2026-12-14T01:20:00Z,day_before,1419.5,6,player_receptions,1,686
+2026-12-13T15:43:57Z,game_lines,,30 games,,morning,,,"spreads,totals",2,680
+2026-12-13T15:43:58Z,props,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons @ Cleveland Browns,2026-12-13T18:00:00Z,morning,136.0,6,player_receptions|player_receptions_alternate,2,678
+2026-12-13T15:43:59Z,props,bec99e2f2b4c80e345731d69ee38d831,Tampa Bay Buccaneers @ Baltimore Ravens,2026-12-13T18:00:00Z,morning,136.0,6,player_receptions|player_receptions_alternate,2,676
+2026-12-13T15:44:00Z,props,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints @ Carolina Panthers,2026-12-13T18:00:00Z,morning,136.0,6,player_receptions|player_receptions_alternate,2,674
+2026-12-13T16:45:07Z,props,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons @ Cleveland Browns,2026-12-13T18:00:00Z,inactives,74.9,6,player_receptions,1,673
+2026-12-13T16:45:07Z,props,bec99e2f2b4c80e345731d69ee38d831,Tampa Bay Buccaneers @ Baltimore Ravens,2026-12-13T18:00:00Z,inactives,74.9,6,player_receptions,1,672
+2026-12-13T16:45:08Z,props,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints @ Carolina Panthers,2026-12-13T18:00:00Z,inactives,74.9,6,player_receptions,1,671
+2026-12-13T16:45:08Z,props,2c6added7199a59f1e9dae8492c29da4,Chicago Bears @ Miami Dolphins,2026-12-13T18:00:00Z,inactives,74.9,6,player_receptions,1,670
+2026-12-13T16:45:09Z,props,5185ace33aebc87d39074147940f2fa5,Denver Broncos @ New York Jets,2026-12-13T18:00:00Z,inactives,74.8,6,player_receptions,1,669
+2026-12-13T16:45:09Z,props,a31f461ccd92e1072f23ccfae281ae9a,Tennessee Titans @ Detroit Lions,2026-12-13T18:00:00Z,inactives,74.8,6,player_receptions,1,668
+2026-12-13T16:45:10Z,props,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans @ Washington Commanders,2026-12-13T18:00:00Z,inactives,74.8,6,player_receptions,1,667
+2026-12-13T16:45:10Z,props,45203f985f8d1567ad19b0617dd267f8,Indianapolis Colts @ Philadelphia Eagles,2026-12-13T18:00:00Z,inactives,74.8,6,player_receptions,1,666
+2026-12-13T16:45:11Z,props,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,Kansas City Chiefs @ Cincinnati Bengals,2026-12-13T18:00:00Z,inactives,74.8,6,player_receptions,1,665
+2026-12-13T16:53:16Z,props,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,Kansas City Chiefs @ Cincinnati Bengals,2026-12-13T18:00:00Z,manual,66.7,6,player_receptions,1,664
+2026-12-13T16:53:16Z,props,2c6added7199a59f1e9dae8492c29da4,Chicago Bears @ Miami Dolphins,2026-12-13T18:00:00Z,manual,66.7,6,player_receptions,1,663
+2026-12-13T16:53:16Z,props,45203f985f8d1567ad19b0617dd267f8,Indianapolis Colts @ Philadelphia Eagles,2026-12-13T18:00:00Z,manual,66.7,6,player_receptions,1,662
+2026-12-13T16:53:17Z,props,5185ace33aebc87d39074147940f2fa5,Denver Broncos @ New York Jets,2026-12-13T18:00:00Z,manual,66.7,6,player_receptions,1,661
+2026-12-13T16:53:17Z,props,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans @ Washington Commanders,2026-12-13T18:00:00Z,manual,66.7,6,player_receptions,1,660
+2026-12-13T16:53:18Z,props,a31f461ccd92e1072f23ccfae281ae9a,Tennessee Titans @ Detroit Lions,2026-12-13T18:00:00Z,manual,66.7,6,player_receptions,1,659
+2026-12-13T16:53:18Z,props,bec99e2f2b4c80e345731d69ee38d831,Tampa Bay Buccaneers @ Baltimore Ravens,2026-12-13T18:00:00Z,manual,66.7,6,player_receptions,1,658
+2026-12-13T16:53:19Z,props,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints @ Carolina Panthers,2026-12-13T18:00:00Z,manual,66.7,6,player_receptions,1,657
+2026-12-13T16:53:19Z,props,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons @ Cleveland Browns,2026-12-13T18:00:00Z,manual,66.7,6,player_receptions,1,656
+2026-12-13T16:53:19Z,props,484c491dc1dee090d740ba077b7d9709,Los Angeles Chargers @ Las Vegas Raiders,2026-12-13T21:05:00Z,manual,251.7,6,player_receptions,1,655
+2026-12-13T16:53:20Z,props,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams @ San Francisco 49ers,2026-12-13T21:25:00Z,manual,271.7,6,player_receptions,1,654
+2026-12-13T16:53:20Z,props,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants @ Seattle Seahawks,2026-12-13T21:25:00Z,manual,271.7,6,player_receptions,1,653
+2026-12-13T16:53:20Z,props,c4877c048defcb80e0ab37c0688f37f6,Buffalo Bills @ Green Bay Packers,2026-12-14T01:20:00Z,manual,506.7,6,player_receptions,1,652
+2026-12-13T16:53:21Z,props,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers @ Jacksonville Jaguars,2026-12-15T01:15:00Z,manual,1941.6,6,player_receptions,1,651
+2026-12-13T17:21:21Z,props,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,Kansas City Chiefs @ Cincinnati Bengals,2026-12-13T18:00:00Z,manual,38.6,6,player_receptions,1,650
+2026-12-13T17:21:21Z,props,2c6added7199a59f1e9dae8492c29da4,Chicago Bears @ Miami Dolphins,2026-12-13T18:00:00Z,manual,38.6,6,player_receptions,1,649
+2026-12-13T17:21:22Z,props,45203f985f8d1567ad19b0617dd267f8,Indianapolis Colts @ Philadelphia Eagles,2026-12-13T18:00:00Z,manual,38.6,6,player_receptions,1,648
+2026-12-13T17:21:22Z,props,5185ace33aebc87d39074147940f2fa5,Denver Broncos @ New York Jets,2026-12-13T18:00:00Z,manual,38.6,6,player_receptions,1,647
+2026-12-13T17:21:22Z,props,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans @ Washington Commanders,2026-12-13T18:00:00Z,manual,38.6,6,player_receptions,1,646
+2026-12-13T17:21:23Z,props,a31f461ccd92e1072f23ccfae281ae9a,Tennessee Titans @ Detroit Lions,2026-12-13T18:00:00Z,manual,38.6,6,player_receptions,1,645
+2026-12-13T17:21:23Z,props,bec99e2f2b4c80e345731d69ee38d831,Tampa Bay Buccaneers @ Baltimore Ravens,2026-12-13T18:00:00Z,manual,38.6,6,player_receptions,1,644
+2026-12-13T17:21:24Z,props,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints @ Carolina Panthers,2026-12-13T18:00:00Z,manual,38.6,6,player_receptions,1,643
+2026-12-13T17:21:24Z,props,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons @ Cleveland Browns,2026-12-13T18:00:00Z,manual,38.6,6,player_receptions,1,642
+2026-12-13T17:21:24Z,props,484c491dc1dee090d740ba077b7d9709,Los Angeles Chargers @ Las Vegas Raiders,2026-12-13T21:05:00Z,manual,223.6,6,player_receptions,1,641
+2026-12-13T17:21:25Z,props,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams @ San Francisco 49ers,2026-12-13T21:25:00Z,manual,243.6,6,player_receptions,1,640
+2026-12-13T17:21:25Z,props,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants @ Seattle Seahawks,2026-12-13T21:25:00Z,manual,243.6,6,player_receptions,1,639
+2026-12-13T17:21:26Z,props,c4877c048defcb80e0ab37c0688f37f6,Buffalo Bills @ Green Bay Packers,2026-12-14T01:20:00Z,manual,478.6,6,player_receptions,1,638
+2026-12-13T17:21:26Z,props,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers @ Jacksonville Jaguars,2026-12-15T01:15:00Z,manual,1913.6,6,player_receptions,1,637
+2026-12-13T17:30:02Z,props,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons @ Cleveland Browns,2026-12-13T18:00:00Z,pre_30,30.0,6,player_receptions,1,636
+2026-12-13T17:30:03Z,props,bec99e2f2b4c80e345731d69ee38d831,Tampa Bay Buccaneers @ Baltimore Ravens,2026-12-13T18:00:00Z,pre_30,29.9,6,player_receptions,1,635
+2026-12-13T17:30:03Z,props,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints @ Carolina Panthers,2026-12-13T18:00:00Z,pre_30,29.9,6,player_receptions,1,634
+2026-12-13T17:30:04Z,props,2c6added7199a59f1e9dae8492c29da4,Chicago Bears @ Miami Dolphins,2026-12-13T18:00:00Z,pre_30,29.9,6,player_receptions,1,633
+2026-12-13T17:30:04Z,props,5185ace33aebc87d39074147940f2fa5,Denver Broncos @ New York Jets,2026-12-13T18:00:00Z,pre_30,29.9,6,player_receptions,1,632
+2026-12-13T17:30:04Z,props,a31f461ccd92e1072f23ccfae281ae9a,Tennessee Titans @ Detroit Lions,2026-12-13T18:00:00Z,pre_30,29.9,6,player_receptions,1,631
+2026-12-13T17:30:05Z,props,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans @ Washington Commanders,2026-12-13T18:00:00Z,pre_30,29.9,6,player_receptions,1,630
+2026-12-13T17:30:05Z,props,45203f985f8d1567ad19b0617dd267f8,Indianapolis Colts @ Philadelphia Eagles,2026-12-13T18:00:00Z,pre_30,29.9,6,player_receptions,1,629
+2026-12-13T17:30:06Z,props,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,Kansas City Chiefs @ Cincinnati Bengals,2026-12-13T18:00:00Z,pre_30,29.9,6,player_receptions,1,628
+2026-12-13T17:54:28Z,props,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons @ Cleveland Browns,2026-12-13T18:03:00Z,close,8.5,6,player_receptions|player_receptions_alternate,2,626
+2026-12-13T17:54:28Z,props,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints @ Carolina Panthers,2026-12-13T18:00:00Z,close,5.5,6,player_receptions|player_receptions_alternate,2,624
+2026-12-13T17:54:29Z,props,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans @ Washington Commanders,2026-12-13T18:00:00Z,close,5.5,6,player_receptions|player_receptions_alternate,2,622
+2026-12-13T17:54:29Z,props,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons @ Cleveland Browns,2026-12-13T18:03:00Z,close_2,8.5,6,player_receptions|player_receptions_alternate,2,620
+2026-12-13T17:54:29Z,props,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints @ Carolina Panthers,2026-12-13T18:00:00Z,close_2,5.5,6,player_receptions|player_receptions_alternate,2,618
+2026-12-13T17:54:30Z,props,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans @ Washington Commanders,2026-12-13T18:00:00Z,close_2,5.5,6,player_receptions|player_receptions_alternate,2,616
+2026-12-13T17:58:56Z,props,bec99e2f2b4c80e345731d69ee38d831,Tampa Bay Buccaneers @ Baltimore Ravens,2026-12-13T18:05:00Z,close,6.1,6,player_receptions|player_receptions_alternate,2,614
+2026-12-13T17:58:56Z,props,2c6added7199a59f1e9dae8492c29da4,Chicago Bears @ Miami Dolphins,2026-12-13T18:05:00Z,close,6.1,6,player_receptions|player_receptions_alternate,2,612
+2026-12-13T17:58:57Z,props,5185ace33aebc87d39074147940f2fa5,Denver Broncos @ New York Jets,2026-12-13T18:05:00Z,close,6.0,6,player_receptions|player_receptions_alternate,2,610
+2026-12-13T17:58:57Z,props,a31f461ccd92e1072f23ccfae281ae9a,Tennessee Titans @ Detroit Lions,2026-12-13T18:05:00Z,close,6.0,6,player_receptions|player_receptions_alternate,2,608
+2026-12-13T17:58:57Z,props,45203f985f8d1567ad19b0617dd267f8,Indianapolis Colts @ Philadelphia Eagles,2026-12-13T18:05:00Z,close,6.0,6,player_receptions|player_receptions_alternate,2,606
+2026-12-13T17:58:58Z,props,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,Kansas City Chiefs @ Cincinnati Bengals,2026-12-13T18:05:00Z,close,6.0,6,player_receptions|player_receptions_alternate,2,604
+2026-12-13T17:58:59Z,props,bec99e2f2b4c80e345731d69ee38d831,Tampa Bay Buccaneers @ Baltimore Ravens,2026-12-13T18:05:00Z,close_2,6.0,6,player_receptions|player_receptions_alternate,2,602
+2026-12-13T17:58:59Z,props,2c6added7199a59f1e9dae8492c29da4,Chicago Bears @ Miami Dolphins,2026-12-13T18:05:00Z,close_2,6.0,6,player_receptions|player_receptions_alternate,2,600
+2026-12-13T17:59:00Z,props,5185ace33aebc87d39074147940f2fa5,Denver Broncos @ New York Jets,2026-12-13T18:05:00Z,close_2,6.0,6,player_receptions|player_receptions_alternate,2,598
+2026-12-13T17:59:00Z,props,a31f461ccd92e1072f23ccfae281ae9a,Tennessee Titans @ Detroit Lions,2026-12-13T18:05:00Z,close_2,6.0,6,player_receptions|player_receptions_alternate,2,596
+2026-12-13T17:59:01Z,props,45203f985f8d1567ad19b0617dd267f8,Indianapolis Colts @ Philadelphia Eagles,2026-12-13T18:05:00Z,close_2,6.0,6,player_receptions|player_receptions_alternate,2,594
+2026-12-13T17:59:01Z,props,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,Kansas City Chiefs @ Cincinnati Bengals,2026-12-13T18:05:00Z,close_2,6.0,6,player_receptions|player_receptions_alternate,2,592
+2026-12-13T19:54:29Z,props,484c491dc1dee090d740ba077b7d9709,Los Angeles Chargers @ Las Vegas Raiders,2026-12-13T21:05:00Z,inactives,70.5,6,player_receptions,1,591
+2026-12-13T20:13:55Z,props,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams @ San Francisco 49ers,2026-12-13T21:25:00Z,inactives,71.1,6,player_receptions,1,590
+2026-12-13T20:13:56Z,props,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants @ Seattle Seahawks,2026-12-13T21:25:00Z,inactives,71.1,6,player_receptions,1,589
+2026-12-14T00:39:31Z,props,c4877c048defcb80e0ab37c0688f37f6,Buffalo Bills @ Green Bay Packers,2026-12-14T01:20:00Z,inactives,40.5,6,player_receptions,1,588
+2026-12-14T00:54:28Z,props,c4877c048defcb80e0ab37c0688f37f6,Buffalo Bills @ Green Bay Packers,2026-12-14T01:20:00Z,pre_30,25.5,6,player_receptions,1,587
+2026-12-14T01:13:55Z,props,c4877c048defcb80e0ab37c0688f37f6,Buffalo Bills @ Green Bay Packers,2026-12-14T01:20:00Z,close,6.1,6,player_receptions|player_receptions_alternate,2,585
+2026-12-14T01:13:55Z,props,c4877c048defcb80e0ab37c0688f37f6,Buffalo Bills @ Green Bay Packers,2026-12-14T01:20:00Z,close_2,6.1,6,player_receptions|player_receptions_alternate,2,583
+2026-12-14T01:15:02Z,props,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers @ Jacksonville Jaguars,2026-12-15T01:15:00Z,day_before,1440.0,6,player_receptions,1,582
+2026-12-14T01:15:03Z,props,790af233087803c297861901ffa271d7,San Francisco 49ers @ Los Angeles Chargers,2026-12-18T01:15:00Z,early,5759.9,0,,0,582
+2026-12-14T15:14:41Z,props,790af233087803c297861901ffa271d7,San Francisco 49ers @ Los Angeles Chargers,2026-12-18T01:15:00Z,early,4920.3,5,player_receptions,1,577
+2026-12-14T15:15:03Z,game_lines,,17 games,,morning,,,"spreads,totals",2,575
+2026-12-14T15:15:03Z,props,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers @ Jacksonville Jaguars,2026-12-15T01:15:00Z,morning,599.9,6,player_receptions|player_receptions_alternate,2,573
+2026-12-14T15:15:04Z,props,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers @ Jacksonville Jaguars,2026-12-15T01:15:00Z,morning_2,599.9,6,player_receptions|player_receptions_alternate,2,571
+2026-12-14T15:28:47Z,props,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers @ Jacksonville Jaguars,2026-12-15T01:15:00Z,manual,586.2,6,player_receptions,1,570
+2026-12-15T00:00:03Z,props,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers @ Jacksonville Jaguars,2026-12-15T01:15:00Z,inactives,74.9,6,player_receptions,1,569
+2026-12-15T00:24:51Z,props,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers @ Jacksonville Jaguars,2026-12-15T01:15:00Z,manual,50.1,6,player_receptions,1,568
+2026-12-15T00:45:02Z,props,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers @ Jacksonville Jaguars,2026-12-15T01:15:00Z,pre_30,30.0,6,player_receptions,1,567
+2026-12-15T01:09:28Z,props,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers @ Jacksonville Jaguars,2026-12-15T01:18:00Z,close,8.5,6,player_receptions|player_receptions_alternate,2,565
+2026-12-15T01:09:28Z,props,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers @ Jacksonville Jaguars,2026-12-15T01:18:00Z,close_2,8.5,6,player_receptions|player_receptions_alternate,2,563
+2026-12-15T22:00:02Z,props,171aba127aaad3dcbe32a02fc194eb32,Seattle Seahawks @ Philadelphia Eagles,2026-12-19T22:00:00Z,early,5760.0,6,player_receptions,1,558
+2026-12-16T01:24:27Z,props,784568b1df055bf7eb8780c110d5e910,Chicago Bears @ Buffalo Bills,2026-12-20T01:20:00Z,early,5755.5,6,player_receptions,1,557
+2026-12-16T18:09:11Z,props,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons @ Washington Commanders,2026-12-20T18:00:00Z,early,5750.8,5,player_receptions,1,552
+2026-12-16T18:09:12Z,props,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens @ Pittsburgh Steelers,2026-12-20T18:00:00Z,early,5750.8,6,player_receptions,1,551
+2026-12-16T18:09:12Z,props,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals @ Carolina Panthers,2026-12-20T18:00:00Z,early,5750.8,6,player_receptions,1,550
+2026-12-16T18:09:12Z,props,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns @ New York Giants,2026-12-20T18:00:00Z,early,5750.8,6,player_receptions,1,549
+2026-12-16T18:09:13Z,props,99719df35bc2efdcc72096f865ed8841,Miami Dolphins @ Green Bay Packers,2026-12-20T18:00:00Z,early,5750.8,4,player_receptions,1,548
+2026-12-16T18:09:13Z,props,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars @ Houston Texans,2026-12-20T18:00:00Z,early,5750.8,4,player_receptions,1,547
+2026-12-16T18:09:14Z,props,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts @ Tennessee Titans,2026-12-20T18:00:00Z,early,5750.8,6,player_receptions,1,546
+2026-12-16T18:09:14Z,props,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,early,5750.8,0,,0,546
+2026-12-16T21:09:12Z,props,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets @ Arizona Cardinals,2026-12-20T21:05:00Z,early,5755.8,3,player_receptions,1,545
+2026-12-16T21:39:12Z,props,77396e9d565860fbfd05779028223a8a,Dallas Cowboys @ Los Angeles Rams,2026-12-20T21:25:00Z,early,5745.8,6,player_receptions,1,544
+2026-12-16T21:39:13Z,props,9f507007b9c0a7082c1471a5fa841336,Denver Broncos @ Las Vegas Raiders,2026-12-20T21:25:00Z,early,5745.8,6,player_receptions,1,543

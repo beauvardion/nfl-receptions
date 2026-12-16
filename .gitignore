@@ -1,0 +1,39 @@
+# ---- never commit keys (the repository is public)
+odds_api_keys.txt
+*.env
+.env*
+pull_nfl_receptions_odds.py
+
+# ---- local tools and outputs
+.venv/
+venv/
+__pycache__/
+*.pyc
+_site/
+.plan.json
+*.bat
+*.log
+
+# ---- the data folder stays out of git (it lives in the Actions cache and the data-snapshot release),
+#      except the small files that must never be lost: the pick ledger, the game archive, the board,
+#      the schedule, and your override files
+/data/*
+!/data/picks/
+/data/picks/*
+!/data/picks/pick_ledger.json
+!/data/picks/game_archive/
+!/data/picks/week_board.json
+!/data/picks/schedule_state.json
+!/data/reference/
+/data/reference/*
+!/data/reference/*.csv
+
+# ---- odds: the live collector's snapshots and the historical morning CSV
+/odds_data/*
+!/odds_data/live/
+!/odds_data/nfl_receptions_odds.csv
+/odds_data/live/running.lock
+/odds_data/live/*.tmp
+/odds_data/live/live_receptions_odds.csv
+/odds_data/live/live_game_lines.csv
+/odds_data/live/run_log.txt

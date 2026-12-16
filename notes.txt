@@ -1,0 +1,3 @@
+Every Monday: run 
+.venv\Scripts\python.exe collect_live_odds.py --status
+It lists any game from the last two weeks that’s missing a close, which tells you the computer was off.

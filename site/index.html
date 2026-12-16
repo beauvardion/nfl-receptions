@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NFL receptions model</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+:root {
+  color-scheme: light dark;
+  --font-anthropic-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-anthropic-serif: Georgia, "Times New Roman", serif;
+  --bg: #ffffff; --color-fg: #16181d; --color-fg-muted: #5d6470; --color-panel: #f6f7f9; --color-border-line: #dfe3e8;
+  --color-warn: #b45309;
+  --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 14px; --cds-gap-xl: 24px;
+  --cds-pad-sm: 8px; --cds-pad-md: 12px; --cds-pad-lg: 16px; --cds-radius: 8px;
+  --cds-font-size-title: 28px; --cds-font-size-heading: 19px; --cds-font-size-body: 15px; --cds-font-size-caption: 13px;
+  --cds-font-weight-medium: 600;
+  --cds-text-secondary: #5d6470; --cds-chart-axis: #b8bec7; --cds-chart-grid: #e8ebef; --cds-chart-reference: #8a919b; --cds-chart-muted: #a8afb8;
+  --cds-surface-popover: #ffffff; --cds-border: #d5dae0; --cds-shadow-popover: 0 4px 14px rgba(0,0,0,.12);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111317; --color-fg: #eceef1; --color-fg-muted: #9aa2ad; --color-panel: #1a1d22; --color-border-line: #2c3138;
+    --color-warn: #f0a04b; --cds-text-secondary: #9aa2ad; --cds-chart-axis: #4a515b; --cds-chart-grid: #252a31;
+    --cds-chart-reference: #7d8590; --cds-chart-muted: #5f6772; --cds-surface-popover: #22262c; --cds-border: #3a4048;
+  }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--bg); color: var(--color-fg); font: 15px/1.5 var(--font-anthropic-sans); overflow-x: clip; }
+main { max-width: 1240px; margin: 0 auto; padding: 18px 16px 48px; }
+select, input { font: inherit; font-size: 16px; color: var(--color-fg); background: var(--bg); border: 1px solid var(--cds-border); border-radius: 6px; padding: 7px 9px; min-height: 40px; }
+select:focus-visible, input:focus-visible, button:focus-visible { outline: 2px solid #2f6fdb; outline-offset: 2px; }
+.dash-table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.dash-table th { text-align: left; font-weight: 600; color: var(--color-fg-muted); border-bottom: 1px solid var(--color-border-line); padding: 6px 8px; }
+.dash-table td { border-bottom: 1px solid var(--color-border-line); padding: 6px 8px; }
+.dash-skeleton { min-height: 60px; background: linear-gradient(90deg, var(--color-panel), var(--color-border-line), var(--color-panel)); border-radius: 6px; }
+.ex { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: flex; flex-direction: column; gap: var(--cds-gap-xl); }
+.ex h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+.ex h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.ex h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.ex p { margin: 0; line-height: 1.5; }
+.ex .muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.ex .lead { color: var(--color-fg-muted); max-width: 70ch; }
+.ex .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-width: 0; }
+.ex .pickers { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: end; }
+.ex .pickers label { display: flex; flex-direction: column; gap: var(--cds-gap-xs); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.ex .pickers select { min-width: 200px; max-width: 100%; }
+.ex .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--cds-gap-md); }
+.ex .fact .big { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
+.ex .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: var(--cds-gap-md); }
+.ex .grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: var(--cds-gap-md); }
+.ex .chart { position: relative; min-height: 230px; width: 100%; }
+.ex .chart.small { min-height: 190px; }
+.ex .chart svg { display: block; width: 100%; overflow: visible; }
+.ex .chart text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+.ex .chart .axis path, .ex .chart .axis line { stroke: var(--cds-chart-axis); }
+.ex .chart .grid line { stroke: var(--cds-chart-grid); }
+.ex .chart .grid path { display: none; }
+.ex .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 8px; font-size: var(--cds-font-size-caption); color: var(--color-fg); white-space: nowrap; z-index: 5; }
+.ex .note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.45; }
+.ex .note b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.ex .legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.ex .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+.ex details summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+.ex details p { margin-top: var(--cds-gap-sm); color: var(--color-fg-muted); max-width: 75ch; }
+.ex .pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: var(--cds-gap-md); }
+.ex .pcard { border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-sm); position: relative; min-width: 0; background: var(--bg); }
+.ex .pcard .pname { font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-body); }
+.ex .pcard .pmeta { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.45; }
+.ex .pcard .pmeta b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.ex .warn { color: var(--color-warn); }
+.ex .tabs { display: flex; gap: var(--cds-gap-sm); border-bottom: 1px solid var(--color-border-line); overflow-x: auto; }
+.ex .tabs button { background: none; border: none; border-bottom: 2px solid transparent; padding: var(--cds-pad-sm) var(--cds-pad-md); font: inherit; color: var(--color-fg-muted); cursor: pointer; margin-bottom: -1px; white-space: nowrap; min-height: 44px; }
+.ex .tabs button[aria-pressed="true"] { color: var(--color-fg); border-bottom-color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.ex .view { display: flex; flex-direction: column; gap: var(--cds-gap-xl); }
+.ex .view[hidden] { display: none; }
+.ex .pickers select:disabled { opacity: 0.5; }
+.ex .dash-table td, .ex .dash-table th { white-space: nowrap; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<main class="ex">
+  <header id="intro">
+    <h1>NFL receptions model</h1>
+    <p class="lead" id="updated">Updated automatically after every scheduled run.</p>
+  </header>
+
+  <nav id="tabs" class="tabs" aria-label="Pages">
+    <button type="button" data-view="week" aria-pressed="true">This week</button>
+    <button type="button" data-view="picks" aria-pressed="false">Picks</button>
+    <button type="button" data-view="record" aria-pressed="false">Live record</button>
+    <button type="button" data-view="markets" aria-pressed="false">Spreads &amp; totals</button>
+    <button type="button" data-view="games" aria-pressed="false">Game explorer</button>
+    <button type="button" data-view="results" aria-pressed="false">Results vs market</button>
+  </nav>
+
+  <!-- ================= THIS WEEK ================= -->
+  <div id="view-week" class="view">
+  <section class="card">
+    <h2>This week</h2>
+    <p class="note">Every game of the week, including games already played (with results once they are in). The board is rebuilt by the scheduled runs on GitHub: game-day mornings, Tuesday, Friday evening, and whenever you edit an override file. A game that has kicked off never changes; only its result is added.</p>
+    <div class="pickers">
+      <label>Game<select id="tw-game" data-draw="tw-game" aria-label="Game"></select></label>
+    </div>
+    <p class="note" data-draw="tw-status">—</p>
+  </section>
+  <section id="tw-facts" class="facts" data-draw="tw-facts"></section>
+  <section class="grid2">
+    <div class="card"><h3>200 simulated final scores</h3><p class="note">Each dot is one simulated game; above the diagonal is a home win. The ringed dot is the real score once the game is final.</p><div class="chart" id="tw-scores" data-draw="tw-scores"></div></div>
+    <div class="card"><h3>Simulated winning margin (home minus away)</h3><p class="note" id="tw-cover" data-draw="tw-cover">—</p><div class="chart" id="tw-margin" data-draw="tw-margin"></div></div>
+  </section>
+  <section class="card">
+    <h2>Each team's forecast</h2>
+    <p class="note">Plays (Phase 3), dropbacks and targets (Phase 4). A highlighted bar is the real number once the game is final.</p>
+    <h3 id="tw-team-away" data-draw="tw-team" data-side="away">—</h3><div class="grid3" id="tw-pmf-away" data-draw="tw-pmf" data-side="away"></div>
+    <h3 id="tw-team-home" data-draw="tw-team" data-side="home">—</h3><div class="grid3" id="tw-pmf-home" data-draw="tw-pmf" data-side="home"></div>
+  </section>
+  <section class="card">
+    <h2>Each receiver</h2>
+    <p class="note">Forecast before inactives, <b>if he plays</b>. The dashed line is the main betting line. <b>Best bet</b> = a pick under that week's rule (rule 8 from 2026 week 14, rule 7 before), with its units (see the Picks tab for the rule).</p>
+    <div class="pickers"><label>Show<select id="tw-pmode"><option value="rec">Receptions</option><option value="tgt">Targets</option></select></label></div>
+    <h3 id="tw-pl-away-h" data-draw="tw-plh" data-side="away">—</h3><div class="pgrid" id="tw-pl-away" data-draw="tw-pl" data-side="away"></div>
+    <h3 id="tw-pl-home-h" data-draw="tw-plh" data-side="home">—</h3><div class="pgrid" id="tw-pl-home" data-draw="tw-pl" data-side="home"></div>
+  </section>
+  </div>
+
+  <!-- ================= PICKS ================= -->
+  <div id="view-picks" class="view" hidden>
+  <section class="card">
+    <h2>This week's picks</h2>
+    <p class="note">Every prop with odds on the board. <b>Model pick</b> = the side the model prefers to the market. <b>Best bet</b> = rule 7: (model mean 1+ reception from the line, or model % 10+ points from the market) and blended EV 5–20% → 1 or 2 units; any other pick with model % 10+ points from the market → 1 unit; any remaining prop whose better side has a blended EV of 10–20% → 2 units (<b>EV only</b>). <b>From 2026 week 14 (rule 8)</b> every bet also needs a blended EV of 0% or more: backtest 2024–26 2,375 bets, +209.8 units on 2,942 bet (+7.1%). Earlier weeks keep rule 7 (2,981 bets, +220 units on 3,548, +6.2%). Odds = best price among your books at the main line, from each game's <b>game-day morning</b> odds (10 AM ET, or 3 hours before kickoff if earlier): the same moment the backtest priced every prop, so a later run never changes a game's pick. Picks marked <b>provisional</b> were priced before that morning (or, on purpose, at newer odds): the official pick comes from the game-day morning run.</p>
+    <p class="note" data-draw="tw-status">—</p>
+    <div class="pickers">
+      <label>Best bet<select id="pk-best"><option value="all">All props</option><option value="yes">Best bets only</option><option value="no">Not best bets</option></select></label>
+      <label>Units<select id="pk-units"><option value="all">Any</option><option value="1">1 unit</option><option value="2">2 units</option></select></label>
+      <label>Game<select id="pk-game" data-draw="pk-game" aria-label="Game"></select></label>
+      <label>Team<select id="pk-team" data-draw="pk-team" aria-label="Team"></select></label>
+      <label>Position<select id="pk-pos"><option value="all">All</option><option>WR</option><option>TE</option><option>RB</option></select></label>
+      <label>Side<select id="pk-side"><option value="all">Over and under</option><option value="over">Over</option><option value="under">Under</option></select></label>
+      <label>Rule<select id="pk-rule"><option value="all">Any</option><option value="r1">Mean 1+ from line</option><option value="r2">Model 10+ pts from market</option><option value="both">Both</option><option value="evonly">EV only (blended EV 10–20%)</option><option value="none">Neither</option></select></label>
+      <label>Minimum EV<select id="pk-ev"><option value="all">Any</option><option value="0">0%+</option><option value="0.03">3%+</option><option value="0.05">5%+</option><option value="0.1">10%+</option></select></label>
+      <label>Status<select id="pk-status"><option value="all">All games</option><option value="upcoming">Not started</option><option value="started">Started</option><option value="final">Final</option></select></label>
+      <label>Book<select id="pk-book" data-draw="pk-book" aria-label="Book"></select></label>
+      <label>Player<input type="search" id="pk-search" placeholder="Name"></label>
+      <label>Sort by<select id="pk-sort"><option value="ev">EV of the pick</option><option value="units">Units</option><option value="diff">Sim minus line</option><option value="edge">Model % minus market %</option><option value="kick">Kickoff</option><option value="player">Player</option></select></label>
+    </div>
+  </section>
+  <section id="pk-facts" class="facts" data-draw="pk-facts"></section>
+  <section class="card"><div id="pk-table" data-draw="pk-table"></div></section>
+  </div>
+
+  <!-- ================= LIVE RECORD ================= -->
+  <div id="view-record" class="view" hidden>
+  <section class="card">
+    <h2>Live record: picks made before kickoff</h2>
+    <p class="note">Every best bet locked in <b>before its game kicked off</b>, from 2026 week 13 on (the first week the pick ledger kept them): the exact line, price, book and units shown on the board before the game, graded on the real catch count. Picks first recorded after kickoff are left out, and nothing here is rebuilt from the backtest. Weeks 13 and earlier used rule 7; week 14 on, rule 8. A <b>void</b> means the player sat (refunded). <b>Provisional</b> picks were priced without that game-day morning's odds.</p>
+    <div class="pickers">
+      <label>Week<select id="rc-week" data-draw="rc-week" aria-label="Week"></select></label>
+      <label>Result<select id="rc-result"><option value="all">All bets</option><option value="settled">Settled</option><option value="won">Won</option><option value="lost">Lost</option><option value="pending">Not graded yet</option><option value="void">Void</option></select></label>
+      <label>Units<select id="rc-units"><option value="all">Any</option><option value="1">1 unit</option><option value="2">2 units</option></select></label>
+      <label>Side<select id="rc-side"><option value="all">Over and under</option><option value="over">Over</option><option value="under">Under</option></select></label>
+      <label>Position<select id="rc-pos"><option value="all">All</option><option>WR</option><option>TE</option><option>RB</option></select></label>
+      <label>Rule<select id="rc-rule"><option value="all">Any</option><option value="r1">Mean 1+ from line</option><option value="r2">Model 10+ pts from market</option><option value="evonly">EV only</option></select></label>
+      <label>Odds timing<select id="rc-prov"><option value="all">All picks</option><option value="official">Game-day morning odds only</option><option value="prov">Provisional only</option></select></label>
+      <label>Player<input type="search" id="rc-search" placeholder="Name"></label>
+    </div>
+  </section>
+  <section id="rc-facts" class="facts" data-draw="rc-facts"></section>
+  <section class="card"><h3>Profit by week (units)</h3><p class="note">Bars are each week's profit on settled bets; the line is the running total. Uses every filter except the week.</p><div class="chart" id="rc-chart" data-draw="rc-chart"></div></section>
+  <section class="card"><h3>Every bet</h3><div id="rc-table" data-draw="rc-table"></div></section>
+  </div>
+
+  <!-- ================= SPREADS & TOTALS ================= -->
+  <div id="view-markets" class="view" hidden>
+  <section class="card">
+    <h2>Spreads, totals and moneylines: the model's history</h2>
+    <p class="note">Every game 2017 onward. <b>Model %</b> = the share of the game's 500 simulations where that side wins, with pushes left out (a push refunds the bet). <b>Market %</b> = the closing price with the books' margin removed. Results are priced at the real closing odds (or a flat −110, if you choose). Each forecast used only data from before the game. 2018–2021 helped tune the simulator; <b>2022 onward is the clean test</b>.</p>
+    <p class="note"><b>Model view.</b> <b>Own lines (Phase 9, the default)</b>: the model's own spread and total, built from football data only (week-by-week team and QB ratings, injuries, weather; no betting lines), with simulations scaled to them. 2018 on. On held-out games (2022 on) its margin is off by 12.77 points (RMSE) vs 12.35 for the closing spread, its total 13.24 vs 13.05; betting where it differs from the close by 2+ points went 49.6% on spreads and 51.2% on totals. <b>Market-shaped (old)</b>: simulations scaled to the market's own spread and total, so they disagree only about the game's shape (how often the margin lands on 3 or 7). Neither has beaten the closing line so far; use this page to look for situations where one has.</p>
+    <div class="pickers">
+      <label>Model view<select id="mk-view"><option value="own">Own lines (Phase 9)</option><option value="shape">Market-shaped (old)</option></select></label>
+      <label>Market<select id="mk-market"><option value="spread">Spread</option><option value="total">Total</option><option value="ml">Moneyline</option></select></label>
+      <label>Side<select id="mk-side" data-draw="mk-side" aria-label="Side"></select></label>
+      <label>Model % at least<select id="mk-min" data-draw="mk-min" aria-label="Model % at least"></select></label>
+      <label>Model % at most<select id="mk-max" data-draw="mk-max" aria-label="Model % at most"></select></label>
+      <label>Model minus market at least<select id="mk-edge"><option value="all">Any</option><option value="0">0 pts</option><option value="0.01">1 pt</option><option value="0.02">2 pts</option><option value="0.03">3 pts</option><option value="0.05">5 pts</option><option value="0.1">10 pts</option></select></label>
+      <label>Seasons from<select id="mk-from" data-draw="mk-from" aria-label="Seasons from"></select></label>
+      <label>to<select id="mk-to" data-draw="mk-to" aria-label="Seasons to"></select></label>
+      <label>Part of season<select id="mk-part"><option value="all">All games</option><option value="reg">Regular season</option><option value="w1">Weeks 1–4</option><option value="w5">Weeks 5–9</option><option value="w10">Weeks 10–14</option><option value="w15">Weeks 15–18</option><option value="post">Playoffs</option></select></label>
+    </div>
+    <div class="pickers">
+      <label>Spread size<select id="mk-spread"><option value="all">Any</option><option value="0-3">0 to 3</option><option value="3.5-7">3.5 to 7</option><option value="7.5-10">7.5 to 10</option><option value="10.5-99">10.5 or more</option><option value="k3">Exactly 3</option><option value="k7">Exactly 7</option><option value="half">Half-point lines</option><option value="whole">Whole-number lines</option></select></label>
+      <label>Total size<select id="mk-total"><option value="all">Any</option><option value="0-40.5">Under 41</option><option value="41-44.5">41 to 44.5</option><option value="45-48.5">45 to 48.5</option><option value="49-99">49 or more</option></select></label>
+      <label>Division<select id="mk-div"><option value="all">Any</option><option value="div">Division games</option><option value="nodiv">Non-division games</option></select></label>
+      <label>Game<select id="mk-game"><option value="all">Any</option><option value="prime">Prime time</option><option value="noprime">Not prime time</option><option value="neutral">Neutral site</option></select></label>
+      <label>Weather<select id="mk-wx"><option value="all">Any</option><option value="indoor">Indoors</option><option value="outdoor">Outdoors</option><option value="wind10">Wind 10+ mph</option><option value="wind15">Wind 15+ mph</option><option value="cold">Under 35°F</option></select></label>
+      <label>Rest<select id="mk-rest"><option value="all">Any</option><option value="hmore">Home team more rest</option><option value="amore">Away team more rest</option><option value="same">Same rest</option></select></label>
+      <label>QB<select id="mk-qb"><option value="all">All games</option><option value="ok">Projected starters right</option><option value="wrong">A projected starter was wrong</option></select></label>
+      <label>Team bet on<select id="mk-team" data-draw="mk-team" aria-label="Team bet on"></select></label>
+      <label>Price<select id="mk-price"><option value="close">Closing odds</option><option value="flat">Flat −110</option></select></label>
+    </div>
+  </section>
+  <section id="mk-facts" class="facts" data-draw="mk-facts"></section>
+  <section class="card" id="mk-week-card">
+    <h2>This week's games that match</h2>
+    <p class="note">The same filters, applied to this week's games, so you can see where a pattern that has paid shows up now. Every filter above counts except the seasons. Lines, prices and model % come from the latest scheduled run, so prices may have moved since. Bet only where the price is still there.</p>
+    <div id="mk-week" data-draw="mk-week"></div>
+  </section>
+  <section class="grid2">
+    <div class="card"><h3>When the model said X%, how often did that side win?</h3><p class="note">Bets grouped by model %. Honest forecasts sit on the diagonal; the dashed line is the win rate needed to break even at the average price. Bars are 95% ranges: small groups bounce around a lot.</p><div class="chart" id="mk-cal" data-draw="mk-cal"></div></div>
+    <div class="card"><h3>Running profit (units, 1 per bet)</h3><p class="note">In date order. The grey line is the same bets at flat −110.</p><div class="chart" id="mk-cum" data-draw="mk-cum"></div></div>
+  </section>
+  <section class="card"><h3>By season</h3><div id="mk-season" data-draw="mk-season"></div></section>
+  <section class="card">
+    <h3>Games</h3>
+    <div class="pickers"><label>Sort by<select id="mk-sort"><option value="date">Date (newest first)</option><option value="pm">Model %</option><option value="edge">Model minus market</option><option value="profit">Profit</option></select></label></div>
+    <div id="mk-table" data-draw="mk-table"></div>
+  </section>
+  </div>
+
+  <!-- ================= GAME EXPLORER ================= -->
+  <div id="view-games" class="view" hidden>
+  <section id="pick" class="card">
+    <h2>Pick a game</h2>
+    <div class="pickers">
+      <label>Season<select data-draw="season" aria-label="Season"></select></label>
+      <label>Game<select data-draw="game" aria-label="Game"></select></label>
+    </div>
+    <p class="muted">2025 and 2026 games already played. Each forecast was made with only the data available before that game.</p>
+  </section>
+  <section id="game-summary" class="facts">
+    <div class="card fact"><span class="muted">Final score</span><span class="big" data-draw="result">—</span></div>
+    <div class="card fact"><span class="muted">Model's pregame win chance for the home team</span><span class="big" data-draw="pwin">—</span></div>
+    <div class="card fact"><span class="muted">Average simulated score</span><span class="big" data-draw="simavg">—</span></div>
+    <div class="card fact"><span class="muted">Betting market before the game</span><span class="big" data-draw="market">—</span></div>
+  </section>
+  <section id="score-section" class="grid2">
+    <div class="card" id="score-cloud">
+      <h3>200 simulated final scores</h3>
+      <p class="note">Each dot is one simulated game. Dots above the diagonal are home wins. The ringed dot is what actually happened. A wide cloud is normal: football is noisy, and the model knows it.</p>
+      <div class="chart" data-draw="scores"></div>
+    </div>
+    <div class="card" id="margin-dist">
+      <h3>Simulated winning margin (home minus away)</h3>
+      <p class="note">How often each margin came up across the same simulations. The dashed line is the betting market's expected margin; the solid line is the real one.</p>
+      <p class="note" data-draw="cover">—</p>
+      <div class="chart" data-draw="margin"></div>
+    </div>
+  </section>
+  <section id="team-section" class="card">
+    <h2>Each team's forecast vs. what happened</h2>
+    <p class="note">Bars are the model's probability for each count; the highlighted bar is the real number. <b>Percentile</b> = how much of the forecast was below the real result. 50th means right in the middle; 5th or 95th means a surprise. Plays come from the game simulator (Phase 3), dropbacks and targets from the pass-volume model (Phase 4). The section below splits these targets among the receivers (Phase 5).</p>
+    <h3 data-draw="teamname" data-side="away">—</h3>
+    <div class="grid3">
+      <div class="chart small" data-draw="pmf" data-side="away" data-metric="plays"></div>
+      <div class="chart small" data-draw="pmf" data-side="away" data-metric="dropbacks"></div>
+      <div class="chart small" data-draw="pmf" data-side="away" data-metric="targets"></div>
+    </div>
+    <h3 data-draw="teamname" data-side="home">—</h3>
+    <div class="grid3">
+      <div class="chart small" data-draw="pmf" data-side="home" data-metric="plays"></div>
+      <div class="chart small" data-draw="pmf" data-side="home" data-metric="dropbacks"></div>
+      <div class="chart small" data-draw="pmf" data-side="home" data-metric="targets"></div>
+    </div>
+  </section>
+  <section id="player-section" class="card">
+    <h2>Each receiver: forecast vs. what happened</h2>
+    <p class="note">The forecast each player's prop would be priced on: made before inactives were announced, <b>assuming he plays</b> (if he sits, the bet is void). Teammates' injury news is already built in. The highlighted bar is his real number. <b>Receptions</b> = his targets (Phase 5) times his catch chance on each one (Phase 7). Where a betting line existed, the dashed line marks it, with the model's and the market's chance of going over. Players shown: anyone forecast for at least half a target, or who got a target.</p>
+    <div class="pickers"><label>Show<select data-draw="pmode" aria-label="Show targets or receptions"></select></label></div>
+    <h3 data-draw="teamname" data-side="away">—</h3>
+    <div class="pgrid" data-draw="players" data-side="away"></div>
+    <h3 data-draw="teamname" data-side="home">—</h3>
+    <div class="pgrid" data-draw="players" data-side="home"></div>
+  </section>
+  <section id="honesty" class="card">
+    <h2>Is the model honest over many games?</h2>
+    <p class="note">One game proves nothing: a 25% chance happens a quarter of the time. The real test is many games. If the forecasts are honest, real results land in each tenth of their forecast equally often, so every bar below sits near the 10% line. Bars piling up at the edges would mean the model was too confident; piling up in the middle, too cautious. All games 2022 onward, none of which were used to tune the model.</p>
+    <div class="grid3">
+      <div><h3>Plays</h3><div class="chart small" data-draw="pit" data-measure="Plays (Phase 3)"></div></div>
+      <div><h3>Dropbacks</h3><div class="chart small" data-draw="pit" data-measure="Dropbacks (Phase 4)"></div></div>
+      <div><h3>Targets</h3><div class="chart small" data-draw="pit" data-measure="Targets (Phase 4)"></div></div>
+    </div>
+    <div>
+      <h3>When the model said X% to win, how often did the team win?</h3>
+      <p class="note">Home teams grouped by the model's pregame win chance. Honest forecasts fall on the diagonal. Dot size is the number of games; small groups bounce around by chance.</p>
+      <div class="chart" data-draw="winprob"></div>
+    </div>
+  </section>
+  </div>
+
+  <!-- ================= RESULTS VS MARKET ================= -->
+  <div id="view-results" class="view" hidden>
+  <section class="card">
+    <h2>How the model's picks did against the market</h2>
+    <p class="note">Every receptions prop with a morning line (about 10am ET, before inactives). For each one the pick is whichever side, over or under, the model expects to pay more. <b>EV</b> = expected profit per $1 bet at that price, using the model's probabilities. <b>Market %</b> = the books' consensus with their margin removed. Forecasts were made before each game with only earlier data. Props where the player sat are left out (the bet is refunded).</p>
+    <div class="pickers">
+      <label>Season<select data-draw="r-season" aria-label="Season"></select></label>
+      <label>Week<select data-draw="r-week" aria-label="Week"></select></label>
+      <label>Pick<select data-draw="r-side" aria-label="Pick"></select></label>
+      <label>Position<select data-draw="r-pos" aria-label="Position"></select></label>
+      <label>Minimum EV<select data-draw="r-minev" aria-label="Minimum EV"></select></label>
+      <label>Price<select data-draw="r-price" aria-label="Price"></select></label>
+      <label>Probabilities<select data-draw="r-prob" aria-label="Probabilities"></select></label>
+      <label>Games<select data-draw="r-qb" aria-label="Games"></select></label>
+    </div>
+    <p class="note"><b>Blended</b> (Phase 8, the default) = the model combined with the market, refitted each week on earlier props only; this is what the betting rule uses. <b>Model alone</b> = the raw Phase 7 forecast. <b>Games</b>: every forecast uses the QB projected to start the day before (depth chart and injury report), exactly as the weekly run does. "Leave out QB changes" drops games where that projected starter differs from last game's.</p>
+    <p class="note"><b>Best price</b> = the best odds across all books tracked (needs accounts everywhere). <b>Typical book</b> = the median book's odds at that line: closer to what a single account gets.</p>
+  </section>
+  <section class="facts" data-draw="r-summary"></section>
+  <section class="grid2">
+    <div class="card">
+      <h3>Profit by week (units, $1 a bet)</h3>
+      <p class="note">Bars are each week's profit; the line is the running total for the season. Uses every filter except week; the chosen week is outlined.</p>
+      <div class="chart" data-draw="r-weekly"></div>
+    </div>
+    <div class="card">
+      <h3>Promised vs. delivered</h3>
+      <p class="note">Picks grouped by the model's EV. If the model were exactly right, the actual return would match the promised EV in each group. Where the actual bars are much shorter, the model is overconfident there.</p>
+      <div class="chart" data-draw="r-evcheck"></div>
+    </div>
+  </section>
+  <section class="card">
+    <h2>Picks</h2>
+    <div class="pickers">
+      <label>Sort by<select data-draw="r-sort" aria-label="Sort by"></select></label>
+      <label>Order<select data-draw="r-dir" aria-label="Order"></select></label>
+    </div>
+    <div data-draw="r-table"></div>
+  </section>
+  </div>
+</main>
+<script src="runtime.js"></script>
+<script src="app_core.js"></script>
+<script src="app_games.js"></script>
+<script src="app_results.js"></script>
+<script src="app_week.js"></script>
+<script src="app_markets.js"></script>
+<script src="app_record.js"></script>
+<script src="app_tabs.js"></script>
+</body>
+</html>
