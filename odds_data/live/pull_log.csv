@@ -336,3 +336,6 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-17T03:24:06Z,props,790af233087803c297861901ffa271d7,San Francisco 49ers @ Los Angeles Chargers,2026-12-18T01:15:00Z,day_before,1310.9,6,player_receptions,1,542
 2026-12-17T03:24:06Z,props,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints @ Tampa Bay Buccaneers,2026-12-20T18:00:00Z,early,5195.9,4,player_receptions,1,541
 2026-12-17T03:24:06Z,props,b34897a0368d570291d44e176c0c2331,Detroit Lions @ Minnesota Vikings,2026-12-21T01:20:00Z,early,5635.9,6,player_receptions,1,540
+2026-12-17T16:51:25Z,props,790af233087803c297861901ffa271d7,San Francisco 49ers @ Los Angeles Chargers,2026-12-18T01:15:00Z,manual,503.6,6,player_receptions,1,533
+2026-12-17T16:51:25Z,props,171aba127aaad3dcbe32a02fc194eb32,Seattle Seahawks @ Philadelphia Eagles,2026-12-19T22:00:00Z,manual,3188.6,6,player_receptions,1,532
+2026-12-17T16:51:26Z,props,784568b1df055bf7eb8780c110d5e910,Chicago Bears @ Buffalo Bills,2026-12-20T01:20:00Z,manual,3388.6,6,player_receptions,1,531
