@@ -25,12 +25,17 @@ case "${1:-}" in
       elif gh release download "$TAG" --dir /tmp/snap --pattern 'data*.zip' 2>/dev/null; then
         # your first upload: one or more zips (GitHub allows 2 GB per file). Each may hold data/ itself
         # or pieces of the inside of it (e.g. raw/ in one zip, everything else in another).
+        # Zips made by Windows can mark folders read-only on Linux: make everything writable again.
         mkdir -p data
         for z in /tmp/snap/data*.zip; do
           echo "unpacking $(basename "$z")"
-          rm -rf /tmp/snap/unz && unzip -q -o "$z" -d /tmp/snap/unz
-          if [ -d /tmp/snap/unz/data ]; then cp -a /tmp/snap/unz/data/. data/; else cp -a /tmp/snap/unz/. data/; fi
+          u=$(mktemp -d)
+          unzip -q -o "$z" -d "$u"
+          chmod -R u+rwX "$u"
+          if [ -d "$u/data" ]; then cp -a "$u/data/." data/; else cp -a "$u/." data/; fi
+          rm -rf "$u"
         done
+        chmod -R u+rwX data
       else
         echo "::error::No data snapshot found. Upload data.zip to a release tagged $TAG (see README)."
         exit 1
