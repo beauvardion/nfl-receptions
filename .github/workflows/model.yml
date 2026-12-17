@@ -83,13 +83,10 @@ jobs:
       - name: Install the model's packages
         if: steps.plan.outputs.run == 'true'
         run: |
-          if [ -f requirements-lock.txt ]; then
-            # your laptop's exact versions, minus Windows-only packages
-            grep -viE '^(pywin32|pypiwin32|pywinpty|wmi|comtypes|winshell|colorama)([=<> ]|$)' requirements-lock.txt > /tmp/req.txt
-          else
-            cp requirements.txt /tmp/req.txt
-          fi
+          python tools/requirements.py > /tmp/req.txt
+          echo "installing $(grep -c . /tmp/req.txt) packages"
           pip install -q -r /tmp/req.txt
+          python -c "import polars, numpy, scipy, requests, nflreadpy; print('packages ok: polars', polars.__version__)"
 
       - name: Run the model
         id: model
