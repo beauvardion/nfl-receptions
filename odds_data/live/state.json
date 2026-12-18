@@ -367,7 +367,7 @@
    "away_team": "New York Giants"
   }
  },
- "events_fetched": "2026-12-18T05:16:14Z",
+ "events_fetched": "2026-12-18T11:30:40Z",
  "done": {
   "06e52a676b516186989e3b181a37c8a7": {
    "early": "2026-12-01T20:50:01Z",
@@ -670,7 +670,7 @@
  "keys": {
   "key_e53475aa": {
    "remaining": 29,
-   "seen_at": "2026-12-18T05:16:14Z"
+   "seen_at": "2026-12-18T11:30:40Z"
   },
   "key_0f14c5e6": {
    "remaining": 500,
