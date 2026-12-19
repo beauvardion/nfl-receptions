@@ -343,3 +343,8 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-18T05:16:14Z,props,b2759105c27a25289ea1938f290c50fd,New England Patriots @ Kansas City Chiefs,2026-12-22T01:15:00Z,early,5518.8,6,player_receptions,1,529
 2026-12-19T00:05:35Z,props,171aba127aaad3dcbe32a02fc194eb32,Seattle Seahawks @ Philadelphia Eagles,2026-12-19T22:00:00Z,day_before,1314.4,6,player_receptions,1,522
 2026-12-19T05:05:53Z,props,784568b1df055bf7eb8780c110d5e910,Chicago Bears @ Buffalo Bills,2026-12-20T01:20:00Z,day_before,1214.1,6,player_receptions,1,521
+2026-12-19T15:37:32Z,game_lines,,31 games,,morning,,,"spreads,totals",2,513
+2026-12-19T15:37:33Z,props,171aba127aaad3dcbe32a02fc194eb32,Seattle Seahawks @ Philadelphia Eagles,2026-12-19T22:00:00Z,morning,382.4,6,player_receptions|player_receptions_alternate,2,511
+2026-12-19T15:37:33Z,props,171aba127aaad3dcbe32a02fc194eb32,Seattle Seahawks @ Philadelphia Eagles,2026-12-19T22:00:00Z,morning_2,382.4,6,player_receptions|player_receptions_alternate,2,509
+2026-12-19T15:37:33Z,props,784568b1df055bf7eb8780c110d5e910,Chicago Bears @ Buffalo Bills,2026-12-20T01:20:00Z,morning,582.4,6,player_receptions|player_receptions_alternate,2,507
+2026-12-19T15:37:34Z,props,784568b1df055bf7eb8780c110d5e910,Chicago Bears @ Buffalo Bills,2026-12-20T01:20:00Z,morning_2,582.4,6,player_receptions|player_receptions_alternate,2,505
