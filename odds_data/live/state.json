@@ -266,7 +266,7 @@
   },
   "b2759105c27a25289ea1938f290c50fd": {
    "id": "b2759105c27a25289ea1938f290c50fd",
-   "commence_time": "2026-12-22T01:15:00Z",
+   "commence_time": "2026-12-22T01:16:16Z",
    "home_team": "Kansas City Chiefs",
    "away_team": "New England Patriots"
   },
@@ -367,7 +367,7 @@
    "away_team": "New York Giants"
   }
  },
- "events_fetched": "2026-12-21T20:22:04Z",
+ "events_fetched": "2026-12-22T02:17:04Z",
  "done": {
   "06e52a676b516186989e3b181a37c8a7": {
    "early": "2026-12-01T20:50:01Z",
@@ -682,7 +682,7 @@
  "keys": {
   "key_e53475aa": {
    "remaining": 0,
-   "seen_at": "2026-12-21T20:22:04Z"
+   "seen_at": "2026-12-22T02:17:05Z"
   },
   "key_0f14c5e6": {
    "remaining": 500,
