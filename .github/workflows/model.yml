@@ -1,13 +1,17 @@
 # Runs the NFL receptions model on GitHub and publishes the website (GitHub Pages).
-#   every 15 minutes   the odds collector, then scheduler.py decides if a full run is due
+#   every 15 minutes   the odds collector, then scheduler.py decides if a full run is due.
+#                      The tick comes from cron-job.org (a "tick" repository_dispatch, on time) and,
+#                      as a backup, from GitHub's own schedule (which GitHub often skips when busy)
 #                      (game-day mornings, Tuesday 11 AM ET, Friday 5 PM ET)
 #   on a push          to data/reference/ (an override file edited): a full run
 #   by hand            Actions tab -> Model -> Run workflow
 name: Model
 
 on:
+  repository_dispatch:
+    types: [tick]
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "7,22,37,52 * * * *"
   push:
     branches: [main]
     paths: ["data/reference/**"]
@@ -50,14 +54,14 @@ jobs:
           python-version: "3.12"
 
       - name: Odds collector
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || github.event_name == 'repository_dispatch'
         continue-on-error: true
         run: |
           pip install -q requests tzdata
           python collect_live_odds.py --once
 
       - name: Save the odds snapshots
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || github.event_name == 'repository_dispatch'
         run: bash tools/commit.sh "odds $(date -u +%FT%H:%MZ)"
 
       - name: What is due?

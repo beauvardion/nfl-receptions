@@ -115,7 +115,10 @@ def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "plan"
     if cmd == "plan":
         now = now_et()
-        p = plan(now, os.environ.get("EVENT_NAME", "schedule"), os.environ.get("DISPATCH_TASK", ""),
+        event = os.environ.get("EVENT_NAME", "schedule")
+        if event == "repository_dispatch":          # the cron-job.org tick: same as GitHub's own schedule
+            event = "schedule"
+        p = plan(now, event, os.environ.get("DISPATCH_TASK", ""),
                  os.environ.get("DISPATCH_TEAMS", ""))
         p["at"] = f"{now:%Y-%m-%d %H:%M} ET"
         PLAN_FILE.write_text(json.dumps(p))
