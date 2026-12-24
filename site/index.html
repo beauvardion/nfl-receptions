@@ -179,13 +179,15 @@ select:focus-visible, input:focus-visible, button:focus-visible { outline: 2px s
     <h2>Spreads, totals and moneylines: the model's history</h2>
     <p class="note">Every game 2017 onward. <b>Model %</b> = the share of the game's 500 simulations where that side wins, with pushes left out (a push refunds the bet). <b>Market %</b> = the closing price with the books' margin removed. Results are priced at the real closing odds (or a flat −110, if you choose). Each forecast used only data from before the game. 2018–2021 helped tune the simulator; <b>2022 onward is the clean test</b>.</p>
     <p class="note"><b>Model view.</b> <b>Own lines (Phase 9, the default)</b>: the model's own spread and total, built from football data only (week-by-week team and QB ratings, injuries, weather; no betting lines), with simulations scaled to them. 2018 on. On held-out games (2022 on) its margin is off by 12.77 points (RMSE) vs 12.35 for the closing spread, its total 13.24 vs 13.05; betting where it differs from the close by 2+ points went 49.6% on spreads and 51.2% on totals. <b>Market-shaped (old)</b>: simulations scaled to the market's own spread and total, so they disagree only about the game's shape (how often the margin lands on 3 or 7). Neither has beaten the closing line so far; use this page to look for situations where one has.</p>
+    <p class="note"><b>Two kinds of gap.</b> <b>Line gap</b> = the model's line minus the market's, in points, toward the side bet: market HOU by 6.5, model HOU by 8.4 → betting HOU −6.5 has a line gap of +1.9. <b>Chance gap</b> = the model's chance that side wins minus the market's (margin removed), in percentage points: 56.0% vs 50.8% → +5.2%. Spreads and moneylines use the margin; totals use the total. In the market-shaped view the model line is the simulations' average.</p>
     <div class="pickers">
       <label>Model view<select id="mk-view"><option value="own">Own lines (Phase 9)</option><option value="shape">Market-shaped (old)</option></select></label>
       <label>Market<select id="mk-market"><option value="spread">Spread</option><option value="total">Total</option><option value="ml">Moneyline</option></select></label>
       <label>Side<select id="mk-side" data-draw="mk-side" aria-label="Side"></select></label>
       <label>Model % at least<select id="mk-min" data-draw="mk-min" aria-label="Model % at least"></select></label>
       <label>Model % at most<select id="mk-max" data-draw="mk-max" aria-label="Model % at most"></select></label>
-      <label>Model minus market at least<select id="mk-edge"><option value="all">Any</option><option value="0">0 pts</option><option value="0.01">1 pt</option><option value="0.02">2 pts</option><option value="0.03">3 pts</option><option value="0.05">5 pts</option><option value="0.1">10 pts</option></select></label>
+      <label>Model line minus market line at least<select id="mk-ldiff"><option value="all">Any</option><option value="0">0 points</option><option value="0.5">0.5 points</option><option value="1">1 point</option><option value="1.5">1.5 points</option><option value="2">2 points</option><option value="2.5">2.5 points</option><option value="3">3 points</option><option value="4">4 points</option><option value="5">5 points</option><option value="7">7 points</option></select></label>
+      <label>Model % minus market % at least<select id="mk-edge"><option value="all">Any</option><option value="0">0%</option><option value="0.01">+1%</option><option value="0.02">+2%</option><option value="0.03">+3%</option><option value="0.05">+5%</option><option value="0.1">+10%</option></select></label>
       <label>Seasons from<select id="mk-from" data-draw="mk-from" aria-label="Seasons from"></select></label>
       <label>to<select id="mk-to" data-draw="mk-to" aria-label="Seasons to"></select></label>
       <label>Part of season<select id="mk-part"><option value="all">All games</option><option value="reg">Regular season</option><option value="w1">Weeks 1–4</option><option value="w5">Weeks 5–9</option><option value="w10">Weeks 10–14</option><option value="w15">Weeks 15–18</option><option value="post">Playoffs</option></select></label>
@@ -215,7 +217,7 @@ select:focus-visible, input:focus-visible, button:focus-visible { outline: 2px s
   <section class="card"><h3>By season</h3><div id="mk-season" data-draw="mk-season"></div></section>
   <section class="card">
     <h3>Games</h3>
-    <div class="pickers"><label>Sort by<select id="mk-sort"><option value="date">Date (newest first)</option><option value="pm">Model %</option><option value="edge">Model minus market</option><option value="profit">Profit</option></select></label></div>
+    <div class="pickers"><label>Sort by<select id="mk-sort"><option value="date">Date (newest first)</option><option value="pm">Model %</option><option value="edge">Chance gap</option><option value="ldiff">Line gap</option><option value="profit">Profit</option></select></label></div>
     <div id="mk-table" data-draw="mk-table"></div>
   </section>
   </div>

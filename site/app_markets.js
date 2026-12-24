@@ -1,13 +1,17 @@
 // SPREADS & TOTALS: the model's history on game markets, and this week's games that match the filters
 (function () {
   const S = window.EX;
-  const M = S.M = { market: 'spread', side: 'model', min: '0.50', max: 'all', edge: 'all', from: null, to: null, part: 'all', spread: 'all', total: 'all', div: 'all', game: 'all', view: 'own', wx: 'all', rest: 'all', qb: 'all', team: 'all', price: 'close', sort: 'date' };
+  const M = S.M = { market: 'spread', side: 'model', min: '0.50', max: 'all', edge: 'all', ldiff: 'all', from: null, to: null, part: 'all', spread: 'all', total: 'all', div: 'all', game: 'all', view: 'own', wx: 'all', rest: 'all', qb: 'all', team: 'all', price: 'close', sort: 'date' };
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const pct = d3.format('.1%'), pct0 = d3.format('.0%'), sg = d3.format('+.1f'), f1 = d3.format('.1f');
   const num = (v) => (v === null || v === undefined || v === '' ? null : +v);
   const yes = (v) => v === true || v === 'true';
   const FLAT = 1 + 100 / 110;
   const amer = (d) => (d == null ? '—' : d >= 2 ? `+${Math.round((d - 1) * 100)}` : `${Math.round(-100 / (d - 1))}`);
+  // a home-perspective margin as "TEAM by X"; a probability gap as "+5.2%"
+  const byTeam = (r, m) => (m == null || m === '' ? '—' : +m === 0 ? 'even' : `${+m > 0 ? r.home : r.away} by ${f1(Math.abs(+m))}`);
+  const pctPts = (e) => (e === null ? '—' : `${e >= 0 ? '+' : ''}${d3.format('.1f')(e * 100)}%`);
+  const gapPts = (g) => (g === null ? '—' : `${g >= 0 ? '+' : ''}${f1(g)}`);
   const rows = () => { const g = dash.data('markets'); return g.status === 'ok' ? g.data : null; };
   const SIDES = {
     spread: [['model', "The model's side"], ['fav', 'Favorite'], ['dog', 'Underdog'], ['home', 'Home'], ['away', 'Away'], ['hfav', 'Home favorite'], ['hdog', 'Home underdog'], ['afav', 'Away favorite'], ['adog', 'Away underdog']],
@@ -49,7 +53,12 @@
     const team = M.market === 'total' ? null : (H ? r.home : r.away);
     const label = M.market === 'spread' ? `${team} ${H ? (sp > 0 ? '-' : '+') + f1(Math.abs(sp)) : (sp > 0 ? '+' : '-') + f1(Math.abs(sp))}`.replace('+0.0', 'PK').replace('-0.0', 'PK')
       : M.market === 'total' ? `${H ? 'Over' : 'Under'} ${f1(T)}` : `${team} ML`;
-    return { r, s, pm, pk, edge: pk === null ? null : pm - pk, dec, res, units, flat, team, label };
+    // line gap: the model's line minus the market's, in points, in the direction of the bet
+    // (own lines view: Phase 9's own spread / total; market-shaped view: the simulations' averages)
+    const aM = num(own ? r.o_margin : r.sim_margin), aT = num(own ? r.o_total : r.sim_total);
+    const ld = M.market === 'total' ? (aT === null || T === null ? null : H ? aT - T : T - aT)
+      : (aM === null || sp === null ? null : H ? aM - sp : sp - aM);
+    return { r, s, pm, pk, edge: pk === null ? null : pm - pk, ld, dec, res, units, flat, team, label };
   }
   function keep(r, anySeason) {
     const s = +r.season, w = +r.week, sp = Math.abs(num(r.spread)), T = num(r.total), post = r.type !== 'REG';
@@ -81,6 +90,7 @@
     return R.filter(keep).map(bet).filter((b) => b
       && (M.min === 'all' || b.pm >= +M.min - 1e-9) && (M.max === 'all' || b.pm <= +M.max + 1e-9)
       && (M.edge === 'all' || (b.edge !== null && b.edge >= +M.edge - 1e-9))
+      && (M.ldiff === 'all' || (b.ld !== null && b.ld >= +M.ldiff - 1e-9))
       && (M.team === 'all' || b.team === M.team));
   }
   const rec = (B) => { const w = B.filter((b) => b.res > 0).length, l = B.filter((b) => b.res < 0).length; return { w, l, p: B.length - w - l, u: d3.sum(B, (b) => b.units), f: d3.sum(B, (b) => b.flat) }; };
@@ -88,7 +98,7 @@
   // fixed controls: listen only
   const OUT = ['mk-side', 'mk-min', 'mk-max', 'mk-from', 'mk-to', 'mk-team', 'mk-facts', 'mk-week', 'mk-cal', 'mk-cum', 'mk-season', 'mk-table'];
   const redraw = () => OUT.forEach((n) => dash.draw(n));
-  ['view', 'market', 'edge', 'part', 'spread', 'total', 'div', 'game', 'wx', 'rest', 'qb', 'price', 'sort'].forEach((k) => document.querySelectorAll(`#mk-${k}`).forEach((s) => {
+  ['view', 'market', 'edge', 'ldiff', 'part', 'spread', 'total', 'div', 'game', 'wx', 'rest', 'qb', 'price', 'sort'].forEach((k) => document.querySelectorAll(`#mk-${k}`).forEach((s) => {
     s.value = M[k];
     s.addEventListener('change', () => { M[k] = s.value; if (k === 'market') syncDisabled(); redraw(); });
   }));
@@ -134,6 +144,7 @@
   const passes = (b) => b
     && (M.min === 'all' || b.pm >= +M.min - 1e-9) && (M.max === 'all' || b.pm <= +M.max + 1e-9)
     && (M.edge === 'all' || (b.edge !== null && b.edge >= +M.edge - 1e-9))
+    && (M.ldiff === 'all' || (b.ld !== null && b.ld >= +M.ldiff - 1e-9))
     && (M.team === 'all' || b.team === M.team);
   function weekRows() {
     const bd = S.B ? S.B.board : null;
@@ -158,8 +169,8 @@
     if (!B.length) return;
     const wrap = el('div'); wrap.style.overflowX = 'auto';
     const t = el('table', 'dash-table'), hr = el('tr');
-    const cols = ['Kickoff', 'Game', 'Bet', 'Odds', 'Model %', 'Market %', 'Edge', 'Model avg', 'Status'];
-    const right = new Set(['Odds', 'Model %', 'Market %', 'Edge', 'Model avg']);
+    const cols = ['Kickoff', 'Game', 'Bet', 'Odds', 'Model %', 'Market %', 'Chance gap', 'Model line', 'Line gap', 'Status'];
+    const right = new Set(['Odds', 'Model %', 'Market %', 'Chance gap', 'Model line', 'Line gap']);
     cols.forEach((c) => { const th = el('th', null, c); if (right.has(c)) th.style.textAlign = 'right'; hr.append(th); });
     const th = el('thead'); th.append(hr); t.append(th);
     const tb = el('tbody');
@@ -172,9 +183,10 @@
       if (tags) gm.append(el('span', 'muted', tags));
       td(gm);
       const bt = td(b.label); bt.style.fontWeight = '600';
-      td(amer(b.dec), true); td(pct(b.pm), true); td(b.pk === null ? '—' : pct(b.pk), true); td(b.edge === null ? '—' : `${sg(b.edge * 100)} pts`, true);
+      td(amer(b.dec), true); td(pct(b.pm), true); td(b.pk === null ? '—' : pct(b.pk), true); td(pctPts(b.edge), true);
       const avgT = M.view !== 'shape' ? r.o_total : r.sim_total, avgM = M.view !== 'shape' ? r.o_margin : r.sim_margin;
-      td(M.market === 'total' ? (avgT == null ? '—' : f1(+avgT)) : (avgM == null ? '—' : `${r.home} ${sg(+avgM)}`), true);
+      td(M.market === 'total' ? (avgT == null ? '—' : `total ${f1(+avgT)}`) : byTeam(r, avgM), true);
+      td(gapPts(b.ld), true);
       if (r.status === 'final') { const s = td(`Final ${r.away} ${r.as}–${r.hs} ${r.home}: ${b.res > 0 ? 'won' : b.res < 0 ? 'lost' : 'push'}`); s.style.color = b.res > 0 ? dash.colors[0] : b.res < 0 ? dash.colors[1] : ''; }
       else td(r.status === 'started' ? 'Started' : 'Not started');
       tb.append(tr);
@@ -262,14 +274,14 @@
   }
 
   function drawTable(box, B) {
-    const key = { date: (b) => b.r.date, pm: (b) => b.pm, edge: (b) => b.edge ?? -9, profit: (b) => b.units }[M.sort];
+    const key = { date: (b) => b.r.date, pm: (b) => b.pm, edge: (b) => b.edge ?? -9, ldiff: (b) => b.ld ?? -99, profit: (b) => b.units }[M.sort];
     const L = B.slice().sort((a, b) => { const ka = key(a), kb = key(b); return ka < kb ? 1 : ka > kb ? -1 : 0; });
     const shown = L.slice(0, 300);
     box.append(el('p', 'note', L.length > 300 ? `Showing 300 of ${d3.format(',')(L.length)} bets in this order. Totals above count all of them.` : `${L.length} bets.`));
     const wrap = el('div'); wrap.style.overflowX = 'auto';
     const t = el('table', 'dash-table'), hr = el('tr');
-    const cols = ['Date', 'Game', 'Bet', 'Odds', 'Model %', 'Market %', 'Edge', 'Model avg', 'Final', 'Result', 'Units'];
-    const right = new Set(['Odds', 'Model %', 'Market %', 'Edge', 'Model avg', 'Units']);
+    const cols = ['Date', 'Game', 'Bet', 'Odds', 'Model %', 'Market %', 'Chance gap', 'Model line', 'Line gap', 'Final', 'Result', 'Units'];
+    const right = new Set(['Odds', 'Model %', 'Market %', 'Chance gap', 'Model line', 'Line gap', 'Units']);
     cols.forEach((c) => { const th = el('th', null, c); if (right.has(c)) th.style.textAlign = 'right'; hr.append(th); });
     const th = el('thead'); th.append(hr); t.append(th);
     const tb = el('tbody');
@@ -278,9 +290,10 @@
       const td = (c, rt) => { const d = el('td'); if (c instanceof Node) d.append(c); else d.textContent = c; if (rt) d.style.textAlign = 'right'; tr.append(d); return d; };
       td(`${r.date}${r.type !== 'REG' ? ` ${r.type}` : ''}`);
       const gm = el('span', null, `${r.away} at ${r.home} `); gm.append(el('span', 'muted', `wk ${r.week}${yes(r.div) ? ' · division' : ''}${yes(r.qb_wrong) ? ' · QB not as projected' : ''}`)); td(gm);
-      td(b.label); td(amer(b.dec), true); td(pct(b.pm), true); td(b.pk === null ? '—' : pct(b.pk), true); td(b.edge === null ? '—' : `${sg(b.edge * 100)} pts`, true);
-      td(M.view !== 'shape' ? (M.market === 'total' ? (r.o_total == null ? '—' : f1(+r.o_total)) : (r.o_margin == null ? '—' : `${r.home} ${sg(+r.o_margin)}`))
-        : (M.market === 'total' ? f1(+r.sim_total) : `${r.home} ${sg(+r.sim_margin)}`), true);
+      td(b.label); td(amer(b.dec), true); td(pct(b.pm), true); td(b.pk === null ? '—' : pct(b.pk), true); td(pctPts(b.edge), true);
+      const avgT = M.view !== 'shape' ? r.o_total : r.sim_total, avgM = M.view !== 'shape' ? r.o_margin : r.sim_margin;
+      td(M.market === 'total' ? (avgT == null ? '—' : `total ${f1(+avgT)}`) : byTeam(r, avgM), true);
+      td(gapPts(b.ld), true);
       td(`${r.away} ${r.as} – ${r.hs} ${r.home}`);
       const res = td(b.res > 0 ? 'Won' : b.res < 0 ? 'Lost' : 'Push'); res.style.color = b.res > 0 ? dash.colors[0] : b.res < 0 ? dash.colors[1] : '';
       td(b.units === 0 ? '0' : d3.format('+.2f')(b.units), true);
