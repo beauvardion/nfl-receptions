@@ -387,3 +387,4 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-25T15:00:33Z,props,f1af9705dbd2bbe4f1555f080ad06ba2,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,morning,614.4,6,player_receptions|player_receptions_alternate,2,432
 2026-12-25T15:00:34Z,props,f1af9705dbd2bbe4f1555f080ad06ba2,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,morning_2,614.4,6,player_receptions|player_receptions_alternate,2,430
 2026-12-25T16:45:27Z,props,2828c07018dfafbe96aba205809cc7ac,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,inactives,74.5,6,player_receptions,1,429
+2026-12-25T17:15:28Z,props,2828c07018dfafbe96aba205809cc7ac,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,pre_30,44.5,6,player_receptions,1,428
