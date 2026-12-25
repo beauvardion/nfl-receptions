@@ -373,3 +373,4 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-24T16:46:48Z,props,b1c4ec04c3398a9efa25492000858384,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,early,4833.2,6,player_receptions,1,454
 2026-12-24T18:00:50Z,props,2828c07018dfafbe96aba205809cc7ac,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,day_before,1439.2,6,player_receptions,1,453
 2026-12-24T21:30:33Z,props,126f27c71e8130ef87de0d137e833d9b,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,day_before,1439.4,6,player_receptions,1,452
+2026-12-25T00:00:34Z,props,3f226ec5402c6ec4d84a59be80c2fa67,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,inactives,74.4,6,player_receptions,1,451
