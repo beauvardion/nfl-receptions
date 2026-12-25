@@ -379,3 +379,10 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-25T01:00:36Z,props,3f226ec5402c6ec4d84a59be80c2fa67,Houston Texans @ Philadelphia Eagles,2026-12-25T01:15:00Z,close_2,14.4,6,player_receptions|player_receptions_alternate,2,446
 2026-12-25T01:15:25Z,props,f1af9705dbd2bbe4f1555f080ad06ba2,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,day_before,1439.6,6,player_receptions,1,445
 2026-12-25T01:15:26Z,props,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,early,5759.6,6,player_receptions,1,444
+2026-12-25T15:00:33Z,game_lines,,31 games,,morning,,,"spreads,totals",2,442
+2026-12-25T15:00:33Z,props,2828c07018dfafbe96aba205809cc7ac,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,morning,179.4,6,player_receptions|player_receptions_alternate,2,440
+2026-12-25T15:00:33Z,props,2828c07018dfafbe96aba205809cc7ac,Green Bay Packers @ Chicago Bears,2026-12-25T18:00:00Z,morning_2,179.4,6,player_receptions|player_receptions_alternate,2,438
+2026-12-25T15:00:33Z,props,126f27c71e8130ef87de0d137e833d9b,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,morning,389.4,6,player_receptions|player_receptions_alternate,2,436
+2026-12-25T15:00:33Z,props,126f27c71e8130ef87de0d137e833d9b,Buffalo Bills @ Denver Broncos,2026-12-25T21:30:00Z,morning_2,389.4,6,player_receptions|player_receptions_alternate,2,434
+2026-12-25T15:00:33Z,props,f1af9705dbd2bbe4f1555f080ad06ba2,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,morning,614.4,6,player_receptions|player_receptions_alternate,2,432
+2026-12-25T15:00:34Z,props,f1af9705dbd2bbe4f1555f080ad06ba2,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,morning_2,614.4,6,player_receptions|player_receptions_alternate,2,430
