@@ -463,7 +463,7 @@
    "away_team": "Houston Texans"
   }
  },
- "events_fetched": "2026-12-26T19:30:31Z",
+ "events_fetched": "2026-12-26T20:15:24Z",
  "done": {
   "06e52a676b516186989e3b181a37c8a7": {
    "early": "2026-12-01T20:50:01Z",
@@ -775,7 +775,8 @@
    "early": "2026-12-24T16:46:48Z",
    "day_before": "2026-12-25T21:30:32Z",
    "morning": "2026-12-26T15:00:34Z",
-   "morning_2": "2026-12-26T15:00:34Z"
+   "morning_2": "2026-12-26T15:00:34Z",
+   "inactives": "2026-12-26T20:15:24Z"
   },
   "cf5cefa5556bcd0156bd394171ef6c8e": {
    "early": "2026-12-24T16:46:48Z",
@@ -862,11 +863,11 @@
  "keys": {
   "key_e53475aa": {
    "remaining": 0,
-   "seen_at": "2026-12-26T19:30:32Z"
+   "seen_at": "2026-12-26T20:15:24Z"
   },
   "key_0f14c5e6": {
-   "remaining": 394,
-   "seen_at": "2026-12-26T18:00:35Z"
+   "remaining": 393,
+   "seen_at": "2026-12-26T20:15:24Z"
   }
  }
 }
