@@ -412,3 +412,4 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-26T18:00:35Z,props,fe2eb511d4c2da3a8e88b85b4f4e9f7e,Los Angeles Chargers @ Miami Dolphins,2026-12-27T18:00:00Z,day_before,1439.4,6,player_receptions,1,395
 2026-12-26T18:00:35Z,props,669a7b568c2a64f9a136dadb0eda1da8,New England Patriots @ New York Jets,2026-12-27T18:00:00Z,day_before,1439.4,6,player_receptions,1,394
 2026-12-26T20:15:24Z,props,ca8982dccb6c3ae01525800317287f02,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,inactives,74.6,6,player_receptions,1,393
+2026-12-26T20:45:29Z,props,ca8982dccb6c3ae01525800317287f02,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pre_30,44.5,6,player_receptions,1,392
