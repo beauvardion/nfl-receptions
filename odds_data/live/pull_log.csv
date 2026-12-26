@@ -397,3 +397,6 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-25T21:30:31Z,props,ca8982dccb6c3ae01525800317287f02,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,day_before,1439.5,6,player_receptions,1,417
 2026-12-26T00:00:34Z,props,f1af9705dbd2bbe4f1555f080ad06ba2,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,inactives,74.4,6,player_receptions,1,416
 2026-12-26T00:30:28Z,props,f1af9705dbd2bbe4f1555f080ad06ba2,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,pre_30,44.5,6,player_receptions,1,415
+2026-12-26T01:00:34Z,props,f1af9705dbd2bbe4f1555f080ad06ba2,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,close,14.4,6,player_receptions|player_receptions_alternate,2,413
+2026-12-26T01:00:34Z,props,f1af9705dbd2bbe4f1555f080ad06ba2,Los Angeles Rams @ Seattle Seahawks,2026-12-26T01:15:00Z,close_2,14.4,6,player_receptions|player_receptions_alternate,2,411
+2026-12-26T01:00:35Z,props,cf5cefa5556bcd0156bd394171ef6c8e,Washington Commanders @ Minnesota Vikings,2026-12-27T01:00:00Z,day_before,1439.4,6,player_receptions,1,410
