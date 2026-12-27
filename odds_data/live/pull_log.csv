@@ -471,3 +471,5 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-27T20:45:23Z,props,29425f5c68826d615277cf9be2b82e00,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,close,19.6,6,player_receptions|player_receptions_alternate,2,300
 2026-12-27T20:45:23Z,props,29425f5c68826d615277cf9be2b82e00,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,close_2,19.6,6,player_receptions|player_receptions_alternate,2,298
 2026-12-27T20:45:23Z,props,fc7cce3ae7c73cc7151357829e11b6d5,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,pre_30,39.6,6,player_receptions,1,297
+2026-12-27T21:00:34Z,props,fc7cce3ae7c73cc7151357829e11b6d5,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,close,24.4,6,player_receptions|player_receptions_alternate,2,295
+2026-12-27T21:00:35Z,props,fc7cce3ae7c73cc7151357829e11b6d5,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,close_2,24.4,6,player_receptions|player_receptions_alternate,2,293
