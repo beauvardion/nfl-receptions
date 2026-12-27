@@ -467,3 +467,4 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-27T17:45:27Z,props,669a7b568c2a64f9a136dadb0eda1da8,New England Patriots @ New York Jets,2026-12-27T18:00:00Z,close_2,14.5,6,player_receptions|player_receptions_alternate,2,305
 2026-12-27T20:00:31Z,props,29425f5c68826d615277cf9be2b82e00,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,inactives,64.5,6,player_receptions,1,304
 2026-12-27T20:15:24Z,props,fc7cce3ae7c73cc7151357829e11b6d5,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,inactives,69.6,6,player_receptions,1,303
+2026-12-27T20:30:31Z,props,29425f5c68826d615277cf9be2b82e00,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,pre_30,34.5,6,player_receptions,1,302
