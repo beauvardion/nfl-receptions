@@ -418,3 +418,4 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-26T21:15:30Z,props,29425f5c68826d615277cf9be2b82e00,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,day_before,1429.5,6,player_receptions,1,387
 2026-12-26T21:30:31Z,props,fc7cce3ae7c73cc7151357829e11b6d5,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,day_before,1434.5,6,player_receptions,1,386
 2026-12-26T23:45:43Z,props,cf5cefa5556bcd0156bd394171ef6c8e,Washington Commanders @ Minnesota Vikings,2026-12-27T01:00:00Z,inactives,74.3,6,player_receptions,1,385
+2026-12-27T00:15:27Z,props,cf5cefa5556bcd0156bd394171ef6c8e,Washington Commanders @ Minnesota Vikings,2026-12-27T01:00:00Z,pre_30,44.5,6,player_receptions,1,384
