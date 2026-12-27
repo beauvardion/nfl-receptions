@@ -421,3 +421,4 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-27T00:15:27Z,props,cf5cefa5556bcd0156bd394171ef6c8e,Washington Commanders @ Minnesota Vikings,2026-12-27T01:00:00Z,pre_30,44.5,6,player_receptions,1,384
 2026-12-27T00:45:37Z,props,cf5cefa5556bcd0156bd394171ef6c8e,Washington Commanders @ Minnesota Vikings,2026-12-27T01:00:00Z,close,14.4,6,player_receptions|player_receptions_alternate,2,382
 2026-12-27T00:45:37Z,props,cf5cefa5556bcd0156bd394171ef6c8e,Washington Commanders @ Minnesota Vikings,2026-12-27T01:00:00Z,close_2,14.4,6,player_receptions|player_receptions_alternate,2,380
+2026-12-27T01:30:30Z,props,b1c4ec04c3398a9efa25492000858384,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,day_before,1429.5,6,player_receptions,1,379
