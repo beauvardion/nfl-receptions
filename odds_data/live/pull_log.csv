@@ -480,3 +480,6 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-28T01:15:45Z,props,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,day_before,1439.2,6,player_receptions,1,286
 2026-12-28T01:15:45Z,props,be268ce293cf4fad1c0c867a3ca4c257,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:15:00Z,early,5759.2,0,,0,286
 2026-12-28T07:30:46Z,props,be268ce293cf4fad1c0c867a3ca4c257,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:15:00Z,early,5384.2,2,player_receptions,1,285
+2026-12-28T15:00:40Z,game_lines,,17 games,,morning,,,"spreads,totals",2,279
+2026-12-28T15:00:40Z,props,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,morning,614.3,5,player_receptions|player_receptions_alternate,2,277
+2026-12-28T15:00:40Z,props,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,morning_2,614.3,6,player_receptions|player_receptions_alternate,2,275
