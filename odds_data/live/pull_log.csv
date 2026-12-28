@@ -475,3 +475,5 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-27T21:00:35Z,props,fc7cce3ae7c73cc7151357829e11b6d5,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,close_2,24.4,6,player_receptions|player_receptions_alternate,2,293
 2026-12-28T00:15:22Z,props,b1c4ec04c3398a9efa25492000858384,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,inactives,64.6,6,player_receptions,1,292
 2026-12-28T00:45:26Z,props,b1c4ec04c3398a9efa25492000858384,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,pre_30,34.6,6,player_receptions,1,291
+2026-12-28T01:00:37Z,props,b1c4ec04c3398a9efa25492000858384,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,close,19.4,6,player_receptions|player_receptions_alternate,2,289
+2026-12-28T01:00:37Z,props,b1c4ec04c3398a9efa25492000858384,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,close_2,19.4,6,player_receptions|player_receptions_alternate,2,287
