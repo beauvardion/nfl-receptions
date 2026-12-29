@@ -362,7 +362,7 @@
   },
   "ca92c191ebf7361ea56f9bbc09a5f51b": {
    "id": "ca92c191ebf7361ea56f9bbc09a5f51b",
-   "commence_time": "2026-12-29T01:15:00Z",
+   "commence_time": "2026-12-29T01:18:00Z",
    "home_team": "Detroit Lions",
    "away_team": "New York Giants"
   },
@@ -463,7 +463,7 @@
    "away_team": "Houston Texans"
   }
  },
- "events_fetched": "2026-12-29T00:30:30Z",
+ "events_fetched": "2026-12-29T01:00:45Z",
  "done": {
   "06e52a676b516186989e3b181a37c8a7": {
    "early": "2026-12-01T20:50:01Z",
@@ -911,7 +911,9 @@
    "morning": "2026-12-28T15:00:40Z",
    "morning_2": "2026-12-28T15:00:41Z",
    "inactives": "2026-12-29T00:00:34Z",
-   "pre_30": "2026-12-29T00:30:30Z"
+   "pre_30": "2026-12-29T00:30:30Z",
+   "close": "2026-12-29T01:00:46Z",
+   "close_2": "2026-12-29T01:00:46Z"
   },
   "be268ce293cf4fad1c0c867a3ca4c257": {
    "early": "2026-12-28T07:30:46Z"
@@ -938,11 +940,11 @@
  "keys": {
   "key_e53475aa": {
    "remaining": 0,
-   "seen_at": "2026-12-29T00:30:30Z"
+   "seen_at": "2026-12-29T01:00:46Z"
   },
   "key_0f14c5e6": {
-   "remaining": 271,
-   "seen_at": "2026-12-29T00:30:30Z"
+   "remaining": 267,
+   "seen_at": "2026-12-29T01:00:46Z"
   }
  }
 }

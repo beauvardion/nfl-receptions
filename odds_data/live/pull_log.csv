@@ -485,3 +485,5 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-28T15:00:40Z,props,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,morning_2,614.3,6,player_receptions|player_receptions_alternate,2,275
 2026-12-29T00:00:34Z,props,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,inactives,74.4,6,player_receptions,1,272
 2026-12-29T00:30:30Z,props,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,pre_30,44.5,6,player_receptions,1,271
+2026-12-29T01:00:46Z,props,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants @ Detroit Lions,2026-12-29T01:18:00Z,close,17.2,6,player_receptions|player_receptions_alternate,2,269
+2026-12-29T01:00:46Z,props,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants @ Detroit Lions,2026-12-29T01:18:00Z,close_2,17.2,6,player_receptions|player_receptions_alternate,2,267
