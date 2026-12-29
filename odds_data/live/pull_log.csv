@@ -487,3 +487,4 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-29T00:30:30Z,props,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,pre_30,44.5,6,player_receptions,1,271
 2026-12-29T01:00:46Z,props,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants @ Detroit Lions,2026-12-29T01:18:00Z,close,17.2,6,player_receptions|player_receptions_alternate,2,269
 2026-12-29T01:00:46Z,props,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants @ Detroit Lions,2026-12-29T01:18:00Z,close_2,17.2,6,player_receptions|player_receptions_alternate,2,267
+2026-12-29T21:30:30Z,props,c96a3e9e40569b4ed5a546dff131c61d,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,early,5759.5,6,player_receptions,1,262
