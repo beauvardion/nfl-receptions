@@ -489,3 +489,11 @@ pulled_at_utc,kind,event_id,matchup,kickoff_utc,tier,minutes_before_kickoff,n_bo
 2026-12-29T01:00:46Z,props,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants @ Detroit Lions,2026-12-29T01:18:00Z,close_2,17.2,6,player_receptions|player_receptions_alternate,2,267
 2026-12-29T21:30:30Z,props,c96a3e9e40569b4ed5a546dff131c61d,Washington Commanders @ Jacksonville Jaguars,2027-01-02T21:30:00Z,early,5759.5,6,player_receptions,1,262
 2026-12-30T01:00:31Z,props,67d842cb73300ef923959105698b63bb,Kansas City Chiefs @ Los Angeles Chargers,2027-01-03T01:00:00Z,early,5759.5,6,player_receptions,1,261
+2026-12-30T18:15:46Z,props,e5dd9cc3fd5452d55c250949e946743d,New Orleans Saints @ Atlanta Falcons,2027-01-03T18:01:00Z,early,5745.2,3,player_receptions,1,254
+2026-12-30T18:15:46Z,props,d9a186d988a3ede2a33e504f4890fe52,Buffalo Bills @ Miami Dolphins,2027-01-03T18:01:00Z,early,5745.2,3,player_receptions,1,253
+2026-12-30T18:15:46Z,props,b009f04b4f61b264a5163157c3439dc1,Seattle Seahawks @ Carolina Panthers,2027-01-03T18:01:00Z,early,5745.2,6,player_receptions,1,252
+2026-12-30T18:15:46Z,props,f2e03f9b857485bb13211ee0f5eb5935,Indianapolis Colts @ Cleveland Browns,2027-01-03T18:01:00Z,early,5745.2,4,player_receptions,1,251
+2026-12-30T18:15:47Z,props,c8945d476449633912cf51a346ac98ca,New York Giants @ Dallas Cowboys,2027-01-03T18:01:00Z,early,5745.2,5,player_receptions,1,250
+2026-12-30T18:15:47Z,props,419106b9bcc9f7ef39cfc2d1ee9a3f87,Los Angeles Rams @ Tampa Bay Buccaneers,2027-01-03T18:01:00Z,early,5745.2,5,player_receptions,1,249
+2026-12-30T18:15:47Z,props,bfe51fa0034c9d22a69ffd80e2d717f5,Minnesota Vikings @ New York Jets,2027-01-03T18:01:00Z,early,5745.2,4,player_receptions,1,248
+2026-12-30T18:15:47Z,props,d0ffa5ed13cbd7610f9176041464404a,Pittsburgh Steelers @ Tennessee Titans,2027-01-03T18:01:00Z,early,5745.2,5,player_receptions,1,247
